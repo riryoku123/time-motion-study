@@ -11985,6 +11985,30 @@ var createLucideIcon = (iconName, iconNode) => {
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var ArrowLeftRight = createLucideIcon("arrow-left-right", [
+	["path", {
+		d: "M8 3 4 7l4 4",
+		key: "9rb6wj"
+	}],
+	["path", {
+		d: "M4 7h16",
+		key: "6tx8e3"
+	}],
+	["path", {
+		d: "m16 21 4-4-4-4",
+		key: "siv7j2"
+	}],
+	["path", {
+		d: "M20 17H4",
+		key: "h6l3hr"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var ArrowRight = createLucideIcon("arrow-right", [["path", {
 	d: "M5 12h14",
 	key: "1ays0h"
@@ -12091,16 +12115,6 @@ var Check = createLucideIcon("check", [["path", {
 var ChevronDown = createLucideIcon("chevron-down", [["path", {
 	d: "m6 9 6 6 6-6",
 	key: "qrunsl"
-}]]);
-/**
-* @license lucide-react v0.546.0 - ISC
-*
-* This source code is licensed under the ISC license.
-* See the LICENSE file in the root directory of this source tree.
-*/
-var ChevronLeft = createLucideIcon("chevron-left", [["path", {
-	d: "m15 18-6-6 6-6",
-	key: "1wnfg3"
 }]]);
 /**
 * @license lucide-react v0.546.0 - ISC
@@ -12432,32 +12446,6 @@ var Smartphone = createLucideIcon("smartphone", [["rect", {
 	d: "M12 18h.01",
 	key: "mhygvu"
 }]]);
-/**
-* @license lucide-react v0.546.0 - ISC
-*
-* This source code is licensed under the ISC license.
-* See the LICENSE file in the root directory of this source tree.
-*/
-var Sparkles = createLucideIcon("sparkles", [
-	["path", {
-		d: "M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z",
-		key: "1s2grr"
-	}],
-	["path", {
-		d: "M20 2v4",
-		key: "1rf3ol"
-	}],
-	["path", {
-		d: "M22 4h-4",
-		key: "gwowj6"
-	}],
-	["circle", {
-		cx: "4",
-		cy: "20",
-		r: "2",
-		key: "6kqj1y"
-	}]
-]);
 /**
 * @license lucide-react v0.546.0 - ISC
 *
@@ -12806,13 +12794,18 @@ var TRANSLATIONS = {
 			unitMin: "Menit Desimal / Decimal Minutes (m)",
 			unitTmu: "TMU (Time Measurement Unit)",
 			saveAndReturn: "Save",
-			lineTemplateLabel: "Template Line Layout",
+			lineTemplateLabel: "Pilih Type Layout",
 			lineTemplateNone: "Standar (Tabel)",
 			lineTemplateRowsLabel: "Slot / Jalur",
 			lineTemplateHint: "Saat Stopwatch dimulai, data CT otomatis mengisi slot berurutan sesuai arah panah layout.",
 			viewLayout: "Layout",
 			viewTable: "Tabel Log",
 			extraCyclesBadge: (count) => `+${count} siklus di luar slot layout`,
+			swapActionLabel: "Tukar Posisi",
+			swapEditLabel: "Edit Proses",
+			swapPromptBanner: (num, name) => `Pilih sel lain untuk ditukar dengan #${num} (${name})`,
+			swapSourceTag: "TUKAR",
+			swapSuccessToast: (a, b) => `Posisi #${a} dan #${b} berhasil ditukar.`,
 			paretoTitle: "Analisis Pareto & Bottleneck Proses",
 			top3Badge: "Top 3 Bottleneck (Merah)",
 			emptyParetoBefore: "Belum ada data siklus untuk dianalisis. Silakan rekam siklus pada menu",
@@ -12890,7 +12883,7 @@ var TRANSLATIONS = {
 			btnCalibrate: "Kalibrasi",
 			btnCompassOn: "Kompas HP ON",
 			btnCompassOff: "Kompas HP OFF",
-			btnResetMap: "Reset Layout",
+			btnResetMap: "Reset",
 			resetMapTitle: "Kosongkan rute dan mulai ulang dari titik awal",
 			undoTitle: "Undo perubahan peta terakhir",
 			deletePointTitle: (name) => `Hapus ${name}`,
@@ -13359,6 +13352,11 @@ var TRANSLATIONS = {
 			viewLayout: "Layout",
 			viewTable: "Log Table",
 			extraCyclesBadge: (count) => `+${count} cycles beyond layout slots`,
+			swapActionLabel: "Swap Position",
+			swapEditLabel: "Edit Process",
+			swapPromptBanner: (num, name) => `Select another cell to swap with #${num} (${name})`,
+			swapSourceTag: "SWAP",
+			swapSuccessToast: (a, b) => `Swapped positions #${a} and #${b}.`,
 			paretoTitle: "Pareto & Bottleneck Analysis",
 			top3Badge: "Top 3 Bottleneck (Red)",
 			emptyParetoBefore: "No cycle data to analyze yet. Record cycles in the",
@@ -13436,7 +13434,7 @@ var TRANSLATIONS = {
 			btnCalibrate: "Calibrate",
 			btnCompassOn: "Phone Compass ON",
 			btnCompassOff: "Phone Compass OFF",
-			btnResetMap: "Reset Layout",
+			btnResetMap: "Reset",
 			resetMapTitle: "Clear route and restart from Start Point",
 			undoTitle: "Undo last map change",
 			deletePointTitle: (name) => `Delete ${name}`,
@@ -13905,6 +13903,11 @@ var TRANSLATIONS = {
 			viewLayout: "Sơ đồ",
 			viewTable: "Bảng log",
 			extraCyclesBadge: (count) => `+${count} chu kỳ ngoài sơ đồ`,
+			swapActionLabel: "Đổi vị trí",
+			swapEditLabel: "Sửa công đoạn",
+			swapPromptBanner: (num, name) => `Chọn ô khác để đổi với #${num} (${name})`,
+			swapSourceTag: "ĐỔI",
+			swapSuccessToast: (a, b) => `Đã đổi vị trí #${a} và #${b}.`,
 			paretoTitle: "Phân tích Pareto & Điểm nghẽn",
 			top3Badge: "Top 3 Điểm nghẽn (Đỏ)",
 			emptyParetoBefore: "Chưa có dữ liệu chu kỳ. Hãy ghi lại ở tab",
@@ -14451,6 +14454,11 @@ var TRANSLATIONS = {
 			viewLayout: "布局图",
 			viewTable: "记录表",
 			extraCyclesBadge: (count) => `超出当前布局 +${count} 条`,
+			swapActionLabel: "交换位置",
+			swapEditLabel: "编辑工序",
+			swapPromptBanner: (num, name) => `请选择另一个工位与 #${num}（${name}）交换`,
+			swapSourceTag: "待换",
+			swapSuccessToast: (a, b) => `已交换 #${a} 和 #${b} 的位置。`,
 			paretoTitle: "帕累托与瓶颈工序分析",
 			top3Badge: "前3瓶颈工序 (红色)",
 			emptyParetoBefore: "暂无周期数据。请先在",
@@ -14997,6 +15005,11 @@ var TRANSLATIONS = {
 			viewLayout: "레이아웃",
 			viewTable: "로그 표",
 			extraCyclesBadge: (count) => `레이아웃 슬롯 외 +${count}건`,
+			swapActionLabel: "위치 바꾸기",
+			swapEditLabel: "공정 편집",
+			swapPromptBanner: (num, name) => `#${num}(${name})와 바꿀 다른 셀을 선택하세요`,
+			swapSourceTag: "교환",
+			swapSuccessToast: (a, b) => `#${a}과 #${b}의 위치를 서로 바꿨습니다.`,
 			paretoTitle: "파레토 및 병목 공정 분석",
 			top3Badge: "상위 3 병목 (빨강)",
 			emptyParetoBefore: "분석할 사이클 데이터가 없습니다.",
@@ -15543,6 +15556,11 @@ var TRANSLATIONS = {
 			viewLayout: "ผังไลน์",
 			viewTable: "ตาราง",
 			extraCyclesBadge: (count) => `เกินช่องผัง +${count} รอบ`,
+			swapActionLabel: "สลับตำแหน่ง",
+			swapEditLabel: "แก้ไขขั้นตอน",
+			swapPromptBanner: (num, name) => `เลือกช่องอื่นเพื่อสลับกับ #${num} (${name})`,
+			swapSourceTag: "สลับ",
+			swapSuccessToast: (a, b) => `สลับตำแหน่ง #${a} และ #${b} เรียบร้อยแล้ว`,
 			paretoTitle: "วิเคราะห์พาเรโตและคอขวด",
 			top3Badge: "คอขวด 3 อันดับแรก (แดง)",
 			emptyParetoBefore: "ยังไม่มีข้อมูลรอบเวลา โปรดบันทึกที่แท็บ",
@@ -16089,6 +16107,11 @@ var TRANSLATIONS = {
 			viewLayout: "Diseño",
 			viewTable: "Tabla",
 			extraCyclesBadge: (count) => `+${count} ciclos fuera de plantilla`,
+			swapActionLabel: "Intercambiar",
+			swapEditLabel: "Editar Proceso",
+			swapPromptBanner: (num, name) => `Elige otra celda para intercambiar con #${num} (${name})`,
+			swapSourceTag: "CAMBIO",
+			swapSuccessToast: (a, b) => `Posiciones #${a} y #${b} intercambiadas.`,
 			paretoTitle: "Análisis Pareto y Cuellos de Botella",
 			top3Badge: "Top 3 Cuellos de Botella (Rojo)",
 			emptyParetoBefore: "Sin ciclos para analizar aún. Grabe ciclos en la pestaña",
@@ -16691,34 +16714,7 @@ var AdBannerSlot = ({ activeTab, isOnline, adFreeUnlocked, isDarkMode, language 
 			})]
 		})
 	});
-	if (activeTab !== "home") return null;
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-		className: "max-w-4xl mx-auto mt-3",
-		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-			type: "button",
-			onClick: onOpenPro,
-			className: `w-full rounded-xl border px-3.5 py-2.5 flex items-center justify-between gap-2 text-left transition-colors ${isDarkMode ? "bg-[#0E131F] hover:bg-[#161E2E] border-[#1E293B]" : "bg-[#EFECE6] hover:bg-[#E7E3DB] border-[#D5D2CA]"}`,
-			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "flex items-center gap-2 min-w-0",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Sparkles, { className: "w-3.5 h-3.5 text-[#C27803] shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-					className: `text-[11px] truncate ${isDarkMode ? "text-[#94A3B8]" : "text-[#5A626A]"}`,
-					children: [
-						t.ads.promoPrefix,
-						" ",
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("b", {
-							className: isDarkMode ? "text-[#F8FAFC]" : "text-[#1E242B]",
-							children: t.ads.promoBold
-						}),
-						" ",
-						t.ads.promoSuffix
-					]
-				})]
-			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-				className: "inline-flex items-center gap-1 text-[10.5px] font-bold text-[#2E7D5B] shrink-0",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ShieldCheck, { className: "w-3.5 h-3.5" }), t.ads.open]
-			})]
-		})
-	});
+	return null;
 };
 // node_modules/xlsx-js-style/dist/cpexcel.js
 var require_cpexcel = /* @__PURE__ */ __commonJSMin(((exports, module, this$1) => {
@@ -20068,7 +20064,7 @@ var require_cpexcel = /* @__PURE__ */ __commonJSMin(((exports, module, this$1) =
 var require___vite_browser_external = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports = {};
 }));
-// src/utils/exportExcel.ts
+// src/utils/formatters.ts
 var import_xlsx_min = /* @__PURE__ */ __toESM((/* @__PURE__ */ __commonJSMin(((exports, module) => {
 	var define;
 	var XLSX = {};
@@ -37895,339 +37891,13 @@ var import_xlsx_min = /* @__PURE__ */ __toESM((/* @__PURE__ */ __commonJSMin(((e
 		window.XLSX = XLSX;
 	} catch (e) {}
 })))(), 1);
-function convertSecToUnitValue(sec, unit) {
-	if (unit === "m") return Number((sec / 60).toFixed(2));
-	if (unit === "tmu") return Math.round(sec * 27.78);
-	return Number(sec.toFixed(2));
+function formatMs(ms) {
+	const totalSec = ms / 1e3;
+	const mins = Math.floor(totalSec / 60);
+	const secs = Math.floor(totalSec % 60);
+	const hundredths = Math.floor(ms % 1e3 / 10);
+	return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}.${String(hundredths).padStart(2, "0")}`;
 }
-function formatSummaryDuration(sec, unit) {
-	if (unit === "m") return `${(sec / 60).toFixed(2)}m`;
-	if (unit === "tmu") return `${Math.round(sec * 27.78)} TMU`;
-	return `${sec.toFixed(2)}s`;
-}
-function getCycleActionStatus(sec, taktTimeSec, avgSec, isTop3Bottleneck) {
-	if (isTop3Bottleneck) return "Improve Immediately (Top 3 Bottleneck)";
-	if (sec > taktTimeSec) return "Bottleneck";
-	if (sec <= Math.min(taktTimeSec * .55, avgSec > 0 ? avgSec * .65 : taktTimeSec * .55)) return "Potential Combine";
-	return "Normal Balance";
-}
-function downloadCycleTimeExcel(state) {
-	const t = getTranslator(state.settings.language);
-	const cycles = state.timeStudy.cycles;
-	const unit = state.settings.timeUnit || "s";
-	const unitLabel = unit === "tmu" ? "TMU" : unit;
-	const taktSec = Number(state.settings.taktTimeSec) || 2;
-	const totalSec = cycles.reduce((acc, c) => acc + c.durationMs / 1e3, 0);
-	const maxSec = cycles.length ? Math.max(...cycles.map((c) => c.durationMs / 1e3)) : 0;
-	const avgSec = cycles.length ? totalSec / cycles.length : 0;
-	const eff = cycles.length && maxSec > 0 ? Math.min(100, totalSec / (cycles.length * maxSec) * 100) : 0;
-	const kapasitasAvg = avgSec > 0 ? Math.round(3600 / avgSec) : 0;
-	const rankedIds = [...cycles].map((c) => ({
-		id: c.id,
-		sec: c.durationMs / 1e3
-	})).sort((a, b) => b.sec - a.sec).slice(0, 3).filter((x) => x.sec > taktSec).map((x) => x.id);
-	const top3Set = new Set(rankedIds);
-	const thinBorder = {
-		top: {
-			style: "thin",
-			color: { rgb: "CBD5E1" }
-		},
-		bottom: {
-			style: "thin",
-			color: { rgb: "CBD5E1" }
-		},
-		left: {
-			style: "thin",
-			color: { rgb: "CBD5E1" }
-		},
-		right: {
-			style: "thin",
-			color: { rgb: "CBD5E1" }
-		}
-	};
-	const titleStyle = {
-		font: {
-			name: "Calibri",
-			sz: 14,
-			bold: true,
-			color: { rgb: "0F172A" }
-		},
-		alignment: {
-			horizontal: "left",
-			vertical: "center"
-		}
-	};
-	const metaStyle = {
-		font: {
-			name: "Calibri",
-			sz: 10,
-			bold: false,
-			color: { rgb: "334155" }
-		},
-		alignment: {
-			horizontal: "left",
-			vertical: "center"
-		}
-	};
-	const headerStyle = {
-		font: {
-			name: "Calibri",
-			sz: 10,
-			bold: true,
-			color: { rgb: "FFFFFF" }
-		},
-		fill: { fgColor: { rgb: "0B1120" } },
-		alignment: {
-			horizontal: "left",
-			vertical: "center"
-		},
-		border: {
-			top: {
-				style: "thin",
-				color: { rgb: "0B1120" }
-			},
-			bottom: {
-				style: "thin",
-				color: { rgb: "0B1120" }
-			},
-			left: {
-				style: "thin",
-				color: { rgb: "1E293B" }
-			},
-			right: {
-				style: "thin",
-				color: { rgb: "1E293B" }
-			}
-		}
-	};
-	const taktDisplay = formatSummaryDuration(taktSec, unit);
-	const totalCtDisplay = formatSummaryDuration(totalSec, unit);
-	const avgCtDisplay = formatSummaryDuration(avgSec, unit);
-	const rows = [
-		[{
-			v: t.timeStudy.excelReportTitle,
-			t: "s",
-			s: titleStyle
-		}],
-		[{
-			v: `${t.timeStudy.waLine}: ${state.settings.workstationArea || "-"} | ${t.timeStudy.waStyle}: ${state.settings.styleName || "-"} | Takt Time: ${taktDisplay}`,
-			t: "s",
-			s: metaStyle
-		}],
-		[{
-			v: `${t.timeStudy.waTotalCt}: ${totalCtDisplay} | ${t.timeStudy.waEfficiency}: ${eff.toFixed(1)}% | ${t.timeStudy.waAvgCt}: ${avgCtDisplay} | ${t.timeStudy.waCapacity}: ${kapasitasAvg} ${t.timeStudy.pcsPerHourShort}`,
-			t: "s",
-			s: metaStyle
-		}],
-		[],
-		[
-			{
-				v: t.timeStudy.colCycle,
-				t: "s",
-				s: headerStyle
-			},
-			{
-				v: `${t.timeStudy.colLapTime} (${unitLabel})`,
-				t: "s",
-				s: headerStyle
-			},
-			{
-				v: `${t.timeStudy.colVsTarget} (${unitLabel})`,
-				t: "s",
-				s: headerStyle
-			},
-			{
-				v: t.timeStudy.excelProcesses,
-				t: "s",
-				s: headerStyle
-			},
-			{
-				v: t.timeStudy.colOperator,
-				t: "s",
-				s: headerStyle
-			},
-			{
-				v: t.timeStudy.colMachine,
-				t: "s",
-				s: headerStyle
-			},
-			{
-				v: t.timeStudy.colAction,
-				t: "s",
-				s: headerStyle
-			},
-			{
-				v: t.timeStudy.excelCapacityHeader,
-				t: "s",
-				s: {
-					...headerStyle,
-					alignment: {
-						horizontal: "right",
-						vertical: "center"
-					}
-				}
-			}
-		]
-	];
-	const baseTextCell = {
-		font: {
-			name: "Calibri",
-			sz: 10,
-			color: { rgb: "0F172A" }
-		},
-		alignment: {
-			horizontal: "left",
-			vertical: "center"
-		},
-		border: thinBorder
-	};
-	const baseNumCell = {
-		font: {
-			name: "Calibri",
-			sz: 10,
-			color: { rgb: "0F172A" }
-		},
-		alignment: {
-			horizontal: "right",
-			vertical: "center"
-		},
-		border: thinBorder
-	};
-	cycles.forEach((c, idx) => {
-		const sec = c.durationMs / 1e3;
-		const lapVal = convertSecToUnitValue(sec, unit);
-		const diffVal = convertSecToUnitValue(sec - taktSec, unit);
-		const maxCap = sec > 0 ? Math.round(3600 / sec) : 0;
-		const action = getCycleActionStatus(sec, taktSec, avgSec, top3Set.has(c.id));
-		const actionDisplay = action === "Improve Immediately (Top 3 Bottleneck)" ? t.timeStudy.actionImproveTop3 : action === "Bottleneck" ? t.timeStudy.actionBottleneck : action === "Potential Combine" ? t.timeStudy.actionCombine : t.timeStudy.actionNormal;
-		let actionStyle = { ...baseTextCell };
-		if (action === "Improve Immediately (Top 3 Bottleneck)") actionStyle = {
-			font: {
-				name: "Calibri",
-				sz: 10,
-				bold: true,
-				color: { rgb: "B91C1C" }
-			},
-			fill: { fgColor: { rgb: "FFE4E6" } },
-			alignment: {
-				horizontal: "left",
-				vertical: "center"
-			},
-			border: thinBorder
-		};
-		else if (action === "Bottleneck") actionStyle = {
-			font: {
-				name: "Calibri",
-				sz: 10,
-				bold: true,
-				color: { rgb: "B45309" }
-			},
-			fill: { fgColor: { rgb: "FEF3C7" } },
-			alignment: {
-				horizontal: "left",
-				vertical: "center"
-			},
-			border: thinBorder
-		};
-		rows.push([
-			{
-				v: idx + 1,
-				t: "n",
-				s: baseNumCell
-			},
-			{
-				v: lapVal,
-				t: "n",
-				s: baseNumCell
-			},
-			{
-				v: diffVal,
-				t: "n",
-				s: baseNumCell
-			},
-			{
-				v: c.element || `${t.timeStudy.processPrefix} #${idx + 1}`,
-				t: "s",
-				s: baseTextCell
-			},
-			{
-				v: c.operator?.trim() || "-",
-				t: "s",
-				s: baseTextCell
-			},
-			{
-				v: c.machine?.trim() || "-",
-				t: "s",
-				s: baseTextCell
-			},
-			{
-				v: actionDisplay,
-				t: "s",
-				s: actionStyle
-			},
-			{
-				v: maxCap,
-				t: "n",
-				s: baseNumCell
-			}
-		]);
-	});
-	const ws = import_xlsx_min.utils.aoa_to_sheet(rows);
-	ws["!merges"] = [
-		{
-			s: {
-				r: 0,
-				c: 0
-			},
-			e: {
-				r: 0,
-				c: 7
-			}
-		},
-		{
-			s: {
-				r: 1,
-				c: 0
-			},
-			e: {
-				r: 1,
-				c: 7
-			}
-		},
-		{
-			s: {
-				r: 2,
-				c: 0
-			},
-			e: {
-				r: 2,
-				c: 7
-			}
-		}
-	];
-	ws["!cols"] = [
-		{ wch: 10 },
-		{ wch: 15 },
-		{ wch: 15 },
-		{ wch: 24 },
-		{ wch: 18 },
-		{ wch: 16 },
-		{ wch: 38 },
-		{ wch: 21 }
-	];
-	ws["!rows"] = [
-		{ hpt: 24 },
-		{ hpt: 18 },
-		{ hpt: 18 },
-		{ hpt: 10 },
-		{ hpt: 22 }
-	];
-	const wb = import_xlsx_min.utils.book_new();
-	import_xlsx_min.utils.book_append_sheet(wb, ws, "Cycle Time");
-	const safeLine = (state.settings.workstationArea || "Report").replace(/[^a-zA-Z0-9_-]+/g, "_");
-	import_xlsx_min.writeFile(wb, `Report_Cycle_Time_${safeLine}.xlsx`);
-}
-// src/utils/formatters.ts
 function formatRupiah(num) {
 	return "Rp" + Number(num).toLocaleString("id-ID");
 }
@@ -38327,6 +37997,1372 @@ function rebuildTreeSegments(points, existingSegments, walkingSpeedMps) {
 		});
 	});
 	return result;
+}
+// src/utils/lineTemplateFlow.ts
+var LINE_TEMPLATE_DEFS = [
+	{
+		id: "zigzag",
+		name: "ZIG-ZAG"
+	},
+	{
+		id: "ushape",
+		name: "U SHAPE"
+	},
+	{
+		id: "double",
+		name: "DOUBLE LINE"
+	},
+	{
+		id: "single",
+		name: "SINGLE"
+	},
+	{
+		id: "combine",
+		name: "COMBINE LINE"
+	}
+];
+function buildTemplateFlow(templateId, rawRows = 9) {
+	const rows = Math.max(4, Math.min(60, Math.round(rawRows || 9)));
+	const leftSteps = new Array(rows).fill(0);
+	const rightSteps = templateId === "single" ? [] : new Array(rows).fill(0);
+	const startPositions = /* @__PURE__ */ new Set();
+	const endPositions = /* @__PURE__ */ new Set();
+	if (templateId === "single") {
+		for (let r = 0; r < rows; r++) leftSteps[r] = rows - 1 - r;
+		startPositions.add(`center-${rows - 1}`);
+		endPositions.add("center-0");
+		return {
+			isSingle: true,
+			rows,
+			leftSteps,
+			rightSteps,
+			totalSlots: rows,
+			startPositions,
+			endPositions
+		};
+	}
+	if (templateId === "zigzag") {
+		for (let r = 0; r < rows; r++) {
+			leftSteps[r] = rows - 1 - r;
+			rightSteps[r] = rows + (rows - 1 - r);
+		}
+		startPositions.add(`left-${rows - 1}`);
+		endPositions.add("right-0");
+	} else if (templateId === "ushape") {
+		for (let r = 0; r < rows; r++) {
+			leftSteps[r] = r;
+			rightSteps[r] = rows + (rows - 1 - r);
+		}
+		startPositions.add("left-0");
+		endPositions.add("right-0");
+	} else if (templateId === "double") {
+		for (let r = 0; r < rows; r++) {
+			leftSteps[r] = rows - 1 - r;
+			rightSteps[r] = rows + (rows - 1 - r);
+		}
+		startPositions.add(`left-${rows - 1}`);
+		startPositions.add(`right-${rows - 1}`);
+		endPositions.add("right-0");
+	} else {
+		const splitIdx = Math.floor(rows / 2);
+		let step = 0;
+		for (let r = 0; r < splitIdx; r++) leftSteps[r] = step++;
+		for (let r = rows - 1; r >= splitIdx; r--) leftSteps[r] = step++;
+		for (let r = rows - 1; r >= 0; r--) rightSteps[r] = step++;
+		startPositions.add("left-0");
+		startPositions.add(`left-${rows - 1}`);
+		startPositions.add(`right-${rows - 1}`);
+		endPositions.add("right-0");
+	}
+	return {
+		isSingle: false,
+		rows,
+		leftSteps,
+		rightSteps,
+		totalSlots: rows * 2,
+		startPositions,
+		endPositions
+	};
+}
+// src/utils/exportExcel.ts
+function convertSecToUnitValue(sec, unit) {
+	if (unit === "m") return Number((sec / 60).toFixed(2));
+	if (unit === "tmu") return Math.round(sec * 27.78);
+	return Number(sec.toFixed(2));
+}
+function formatSummaryDuration(sec, unit) {
+	if (unit === "m") return `${(sec / 60).toFixed(2)}m`;
+	if (unit === "tmu") return `${Math.round(sec * 27.78)} TMU`;
+	return `${sec.toFixed(2)}s`;
+}
+function getCycleActionStatus(sec, taktTimeSec, avgSec, isTop3Bottleneck) {
+	if (isTop3Bottleneck) return "Improve Immediately (Top 3 Bottleneck)";
+	if (sec > taktTimeSec) return "Bottleneck";
+	if (sec <= Math.min(taktTimeSec * .55, avgSec > 0 ? avgSec * .65 : taktTimeSec * .55)) return "Potential Combine";
+	return "Normal Balance";
+}
+function getLayoutBoxPalette(cycle, action) {
+	if (!cycle) return {
+		bg: "FAF9F5",
+		border: "CBD5E1",
+		titleColor: "64748B",
+		ctColor: "94A3B8",
+		statusTag: "--"
+	};
+	if (action === "Improve Immediately (Top 3 Bottleneck)") return {
+		bg: "FFF1F2",
+		border: "FDA4AF",
+		titleColor: "881337",
+		ctColor: "BE123C",
+		statusTag: "Top 3"
+	};
+	if (action === "Bottleneck") return {
+		bg: "FFFBEB",
+		border: "FCD34D",
+		titleColor: "78350F",
+		ctColor: "B45309",
+		statusTag: "BTL"
+	};
+	if (action === "Potential Combine") return {
+		bg: "F0F9FF",
+		border: "7DD3FC",
+		titleColor: "0C4A6E",
+		ctColor: "0369A1",
+		statusTag: "CMB"
+	};
+	return {
+		bg: "ECFDF5",
+		border: "86EFAC",
+		titleColor: "14532D",
+		ctColor: "15803D",
+		statusTag: "OK"
+	};
+}
+function buildLayoutCardCells(params) {
+	const { cycle, stepIndex, isStart, isEnd, taktSec, avgSec, unit, top3Set, pcsPerHourShort } = params;
+	const sec = cycle ? cycle.durationMs / 1e3 : 0;
+	const isTop3 = cycle ? top3Set.has(cycle.id) : false;
+	const pal = getLayoutBoxPalette(cycle, cycle ? getCycleActionStatus(sec, taktSec, avgSec, isTop3) : "");
+	const bSide = {
+		style: "medium",
+		color: { rgb: pal.border }
+	};
+	const fill = { fgColor: { rgb: pal.bg } };
+	const stepLabel = `#${stepIndex + 1}${isStart ? "  START" : ""}${isEnd ? "  END" : ""}`;
+	const ctRight = cycle ? `${pal.statusTag}   ${formatUnitDuration(sec, unit)}` : "--";
+	const diff = sec - taktSec;
+	const diffStr = cycle ? `${diff >= 0 ? "+" : ""}${diff.toFixed(1)}s` : "";
+	const diffColor = !cycle ? "94A3B8" : diff <= 0 ? "15803D" : "B83A3A";
+	const processName = cycle ? cycle.element : "—";
+	const opMach = cycle ? [cycle.operator, cycle.machine].filter(Boolean).join(" · ") || "-" : "";
+	const maxCap = cycle && sec > 0 ? `${Math.round(3600 / sec)} ${pcsPerHourShort}` : "";
+	return {
+		row0Left: {
+			v: stepLabel,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 9,
+					bold: true,
+					color: { rgb: isStart ? "15803D" : isEnd ? "0369A1" : pal.titleColor }
+				},
+				fill,
+				alignment: {
+					horizontal: "left",
+					vertical: "center"
+				},
+				border: {
+					top: bSide,
+					left: bSide
+				}
+			}
+		},
+		row0Right: {
+			v: ctRight,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 9.5,
+					bold: true,
+					color: { rgb: pal.ctColor }
+				},
+				fill,
+				alignment: {
+					horizontal: "right",
+					vertical: "center"
+				},
+				border: {
+					top: bSide,
+					right: bSide
+				}
+			}
+		},
+		row1Left: {
+			v: processName,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 10,
+					bold: true,
+					color: { rgb: pal.titleColor }
+				},
+				fill,
+				alignment: {
+					horizontal: "left",
+					vertical: "center",
+					wrapText: true
+				},
+				border: { left: bSide }
+			}
+		},
+		row1Right: {
+			v: diffStr,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 9,
+					bold: true,
+					color: { rgb: diffColor }
+				},
+				fill,
+				alignment: {
+					horizontal: "right",
+					vertical: "center"
+				},
+				border: { right: bSide }
+			}
+		},
+		row2Left: {
+			v: opMach,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 8.5,
+					color: { rgb: "475569" }
+				},
+				fill,
+				alignment: {
+					horizontal: "left",
+					vertical: "center",
+					wrapText: true
+				},
+				border: {
+					bottom: bSide,
+					left: bSide
+				}
+			}
+		},
+		row2Right: {
+			v: maxCap,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 8.5,
+					bold: true,
+					color: { rgb: pal.titleColor }
+				},
+				fill,
+				alignment: {
+					horizontal: "right",
+					vertical: "center"
+				},
+				border: {
+					bottom: bSide,
+					right: bSide
+				}
+			}
+		}
+	};
+}
+function downloadCycleTimeExcel(state) {
+	const t = getTranslator(state.settings.language);
+	const cycles = state.timeStudy.cycles;
+	const unit = state.settings.timeUnit || "s";
+	const unitLabel = unit === "tmu" ? "TMU" : unit;
+	const taktSec = Number(state.settings.taktTimeSec) || 2;
+	const totalSec = cycles.reduce((acc, c) => acc + c.durationMs / 1e3, 0);
+	const maxSec = cycles.length ? Math.max(...cycles.map((c) => c.durationMs / 1e3)) : 0;
+	const avgSec = cycles.length ? totalSec / cycles.length : 0;
+	const eff = cycles.length && maxSec > 0 ? Math.min(100, totalSec / (cycles.length * maxSec) * 100) : 0;
+	const kapasitasAvg = avgSec > 0 ? Math.round(3600 / avgSec) : 0;
+	const rankedIds = [...cycles].map((c) => ({
+		id: c.id,
+		sec: c.durationMs / 1e3
+	})).sort((a, b) => b.sec - a.sec).slice(0, 3).filter((x) => x.sec > taktSec).map((x) => x.id);
+	const top3Set = new Set(rankedIds);
+	const tableBorder = {
+		top: {
+			style: "thin",
+			color: { rgb: "CBD5E1" }
+		},
+		bottom: {
+			style: "thin",
+			color: { rgb: "CBD5E1" }
+		},
+		left: {
+			style: "thin",
+			color: { rgb: "CBD5E1" }
+		},
+		right: {
+			style: "thin",
+			color: { rgb: "CBD5E1" }
+		}
+	};
+	const titleStyle = {
+		font: {
+			name: "Calibri",
+			sz: 14,
+			bold: true,
+			color: { rgb: "000000" }
+		},
+		alignment: {
+			horizontal: "left",
+			vertical: "center"
+		}
+	};
+	const metaStyle = {
+		font: {
+			name: "Calibri",
+			sz: 10,
+			bold: false,
+			color: { rgb: "000000" }
+		},
+		alignment: {
+			horizontal: "left",
+			vertical: "center"
+		}
+	};
+	const headerStyle = {
+		font: {
+			name: "Calibri",
+			sz: 10,
+			bold: true,
+			color: { rgb: "000000" }
+		},
+		fill: { fgColor: { rgb: "FABF8F" } },
+		alignment: {
+			horizontal: "left",
+			vertical: "center"
+		},
+		border: {
+			top: {
+				style: "thin",
+				color: { rgb: "64748B" }
+			},
+			bottom: {
+				style: "thin",
+				color: { rgb: "64748B" }
+			},
+			left: {
+				style: "thin",
+				color: { rgb: "64748B" }
+			},
+			right: {
+				style: "thin",
+				color: { rgb: "64748B" }
+			}
+		}
+	};
+	const taktDisplay = formatSummaryDuration(taktSec, unit);
+	const totalCtDisplay = formatSummaryDuration(totalSec, unit);
+	const avgCtDisplay = formatSummaryDuration(avgSec, unit);
+	const rows = [
+		[{
+			v: t.timeStudy.excelReportTitle,
+			t: "s",
+			s: titleStyle
+		}],
+		[{
+			v: `${t.timeStudy.waLine}: ${state.settings.workstationArea || "-"} | ${t.timeStudy.waStyle}: ${state.settings.styleName || "-"} | Takt Time: ${taktDisplay}`,
+			t: "s",
+			s: metaStyle
+		}],
+		[{
+			v: `${t.timeStudy.waTotalCt}: ${totalCtDisplay} | ${t.timeStudy.waEfficiency}: ${eff.toFixed(1)}% | ${t.timeStudy.waAvgCt}: ${avgCtDisplay} | ${t.timeStudy.waCapacity}: ${kapasitasAvg} ${t.timeStudy.pcsPerHourShort}`,
+			t: "s",
+			s: metaStyle
+		}],
+		[],
+		[
+			{
+				v: t.timeStudy.colCycle,
+				t: "s",
+				s: headerStyle
+			},
+			{
+				v: `${t.timeStudy.colLapTime} (${unitLabel})`,
+				t: "s",
+				s: headerStyle
+			},
+			{
+				v: `${t.timeStudy.colVsTarget} (${unitLabel})`,
+				t: "s",
+				s: headerStyle
+			},
+			{
+				v: t.timeStudy.excelProcesses,
+				t: "s",
+				s: headerStyle
+			},
+			{
+				v: t.timeStudy.colOperator,
+				t: "s",
+				s: headerStyle
+			},
+			{
+				v: t.timeStudy.colMachine,
+				t: "s",
+				s: headerStyle
+			},
+			{
+				v: t.timeStudy.colAction,
+				t: "s",
+				s: headerStyle
+			},
+			{
+				v: t.timeStudy.excelCapacityHeader,
+				t: "s",
+				s: {
+					...headerStyle,
+					alignment: {
+						horizontal: "right",
+						vertical: "center"
+					}
+				}
+			}
+		]
+	];
+	const rowTextCell = {
+		font: {
+			name: "Calibri",
+			sz: 10,
+			bold: false,
+			color: { rgb: "000000" }
+		},
+		alignment: {
+			horizontal: "left",
+			vertical: "center"
+		},
+		border: tableBorder
+	};
+	const rowNumCell = {
+		font: {
+			name: "Calibri",
+			sz: 10,
+			bold: false,
+			color: { rgb: "000000" }
+		},
+		alignment: {
+			horizontal: "right",
+			vertical: "center"
+		},
+		border: tableBorder
+	};
+	cycles.forEach((c, idx) => {
+		const sec = c.durationMs / 1e3;
+		const lapVal = convertSecToUnitValue(sec, unit);
+		const diffVal = convertSecToUnitValue(sec - taktSec, unit);
+		const maxCap = sec > 0 ? Math.round(3600 / sec) : 0;
+		const action = getCycleActionStatus(sec, taktSec, avgSec, top3Set.has(c.id));
+		const actionDisplay = action === "Improve Immediately (Top 3 Bottleneck)" ? t.timeStudy.actionImproveTop3 : action === "Bottleneck" ? t.timeStudy.actionBottleneck : action === "Potential Combine" ? t.timeStudy.actionCombine : t.timeStudy.actionNormal;
+		let actionStyle = { ...rowTextCell };
+		if (action === "Improve Immediately (Top 3 Bottleneck)") actionStyle = {
+			font: {
+				name: "Calibri",
+				sz: 10,
+				bold: true,
+				color: { rgb: "000000" }
+			},
+			fill: { fgColor: { rgb: "FFE4E6" } },
+			alignment: {
+				horizontal: "left",
+				vertical: "center"
+			},
+			border: tableBorder
+		};
+		else if (action === "Bottleneck") actionStyle = {
+			font: {
+				name: "Calibri",
+				sz: 10,
+				bold: true,
+				color: { rgb: "000000" }
+			},
+			fill: { fgColor: { rgb: "FEF3C7" } },
+			alignment: {
+				horizontal: "left",
+				vertical: "center"
+			},
+			border: tableBorder
+		};
+		rows.push([
+			{
+				v: idx + 1,
+				t: "n",
+				s: rowNumCell
+			},
+			{
+				v: lapVal,
+				t: "n",
+				s: rowNumCell
+			},
+			{
+				v: diffVal,
+				t: "n",
+				s: rowNumCell
+			},
+			{
+				v: c.element || `${t.timeStudy.processPrefix} #${idx + 1}`,
+				t: "s",
+				s: rowTextCell
+			},
+			{
+				v: c.operator?.trim() || "-",
+				t: "s",
+				s: rowTextCell
+			},
+			{
+				v: c.machine?.trim() || "-",
+				t: "s",
+				s: rowTextCell
+			},
+			{
+				v: actionDisplay,
+				t: "s",
+				s: actionStyle
+			},
+			{
+				v: maxCap,
+				t: "n",
+				s: rowNumCell
+			}
+		]);
+	});
+	const ws = import_xlsx_min.utils.aoa_to_sheet(rows);
+	ws["!merges"] = [
+		{
+			s: {
+				r: 0,
+				c: 0
+			},
+			e: {
+				r: 0,
+				c: 7
+			}
+		},
+		{
+			s: {
+				r: 1,
+				c: 0
+			},
+			e: {
+				r: 1,
+				c: 7
+			}
+		},
+		{
+			s: {
+				r: 2,
+				c: 0
+			},
+			e: {
+				r: 2,
+				c: 7
+			}
+		}
+	];
+	ws["!cols"] = [
+		{ wch: 10 },
+		{ wch: 15 },
+		{ wch: 15 },
+		{ wch: 24 },
+		{ wch: 18 },
+		{ wch: 16 },
+		{ wch: 38 },
+		{ wch: 21 }
+	];
+	ws["!rows"] = [
+		{ hpt: 24 },
+		{ hpt: 18 },
+		{ hpt: 18 },
+		{ hpt: 10 },
+		{ hpt: 22 }
+	];
+	const templateId = state.settings.lineTemplate || "zigzag";
+	const templateName = LINE_TEMPLATE_DEFS.find((d) => d.id === templateId)?.name || "ZIG-ZAG";
+	const colsPerRow = templateId === "single" ? 1 : 2;
+	const baseRows = state.settings.lineTemplateRows || 9;
+	const flow = buildTemplateFlow(templateId, Math.max(baseRows, Math.ceil(cycles.length / colsPerRow)));
+	const blueLine = {
+		style: "medium",
+		color: { rgb: "2563EB" }
+	};
+	const arrowTipFont = {
+		name: "Calibri",
+		sz: 10,
+		bold: true,
+		color: { rgb: "2563EB" }
+	};
+	const layoutTitleStyle = {
+		font: {
+			name: "Calibri",
+			sz: 14,
+			bold: true,
+			color: { rgb: "0F172A" }
+		},
+		alignment: {
+			horizontal: "left",
+			vertical: "center"
+		}
+	};
+	const layoutMetaStyle = {
+		font: {
+			name: "Calibri",
+			sz: 10,
+			color: { rgb: "334155" }
+		},
+		alignment: {
+			horizontal: "left",
+			vertical: "center"
+		}
+	};
+	const layoutRows = [];
+	const layoutRowHeights = [];
+	const layoutMerges = [];
+	const maxColIdx = flow.isSingle ? 3 : 8;
+	layoutRows.push([{
+		v: `${t.timeStudy.tabLayout.toUpperCase()} — ${templateName}`,
+		t: "s",
+		s: layoutTitleStyle
+	}]);
+	layoutRowHeights.push({ hpt: 24 });
+	layoutRows.push([{
+		v: `${t.timeStudy.waLine}: ${state.settings.workstationArea || "-"} | ${t.timeStudy.waStyle}: ${state.settings.styleName || "-"} | Takt Time: ${taktDisplay}`,
+		t: "s",
+		s: layoutMetaStyle
+	}]);
+	layoutRowHeights.push({ hpt: 18 });
+	layoutRows.push([{
+		v: `${t.timeStudy.waTotalCt}: ${totalCtDisplay} | ${t.timeStudy.waEfficiency}: ${eff.toFixed(1)}% | ${t.timeStudy.waAvgCt}: ${avgCtDisplay} | ${t.timeStudy.waCapacity}: ${kapasitasAvg} ${t.timeStudy.pcsPerHourShort}`,
+		t: "s",
+		s: layoutMetaStyle
+	}]);
+	layoutRowHeights.push({ hpt: 18 });
+	layoutMerges.push({
+		s: {
+			r: 0,
+			c: 0
+		},
+		e: {
+			r: 0,
+			c: maxColIdx
+		}
+	}, {
+		s: {
+			r: 1,
+			c: 0
+		},
+		e: {
+			r: 1,
+			c: maxColIdx
+		}
+	}, {
+		s: {
+			r: 2,
+			c: 0
+		},
+		e: {
+			r: 2,
+			c: maxColIdx
+		}
+	});
+	if (flow.isSingle) {
+		layoutRows.push([{
+			v: `OK (${t.timeStudy.actionNormal})`,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 8.5,
+					bold: true,
+					color: { rgb: "15803D" }
+				},
+				fill: { fgColor: { rgb: "ECFDF5" } },
+				alignment: {
+					horizontal: "center",
+					vertical: "center"
+				},
+				border: {
+					top: {
+						style: "thin",
+						color: { rgb: "86EFAC" }
+					},
+					bottom: {
+						style: "thin",
+						color: { rgb: "86EFAC" }
+					},
+					left: {
+						style: "thin",
+						color: { rgb: "86EFAC" }
+					},
+					right: {
+						style: "thin",
+						color: { rgb: "86EFAC" }
+					}
+				}
+			}
+		}, {
+			v: `BTL (${t.timeStudy.actionBottleneck})`,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 8.5,
+					bold: true,
+					color: { rgb: "B45309" }
+				},
+				fill: { fgColor: { rgb: "FFFBEB" } },
+				alignment: {
+					horizontal: "center",
+					vertical: "center"
+				},
+				border: {
+					top: {
+						style: "thin",
+						color: { rgb: "FCD34D" }
+					},
+					bottom: {
+						style: "thin",
+						color: { rgb: "FCD34D" }
+					},
+					left: {
+						style: "thin",
+						color: { rgb: "FCD34D" }
+					},
+					right: {
+						style: "thin",
+						color: { rgb: "FCD34D" }
+					}
+				}
+			}
+		}]);
+		layoutRowHeights.push({ hpt: 17 });
+		layoutRows.push([{
+			v: "Top 3 (Bottleneck)",
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 8.5,
+					bold: true,
+					color: { rgb: "BE123C" }
+				},
+				fill: { fgColor: { rgb: "FFF1F2" } },
+				alignment: {
+					horizontal: "center",
+					vertical: "center"
+				},
+				border: {
+					top: {
+						style: "thin",
+						color: { rgb: "FDA4AF" }
+					},
+					bottom: {
+						style: "thin",
+						color: { rgb: "FDA4AF" }
+					},
+					left: {
+						style: "thin",
+						color: { rgb: "FDA4AF" }
+					},
+					right: {
+						style: "thin",
+						color: { rgb: "FDA4AF" }
+					}
+				}
+			}
+		}, {
+			v: `CMB (${t.timeStudy.actionCombine})`,
+			t: "s",
+			s: {
+				font: {
+					name: "Calibri",
+					sz: 8.5,
+					bold: true,
+					color: { rgb: "0369A1" }
+				},
+				fill: { fgColor: { rgb: "F0F9FF" } },
+				alignment: {
+					horizontal: "center",
+					vertical: "center"
+				},
+				border: {
+					top: {
+						style: "thin",
+						color: { rgb: "7DD3FC" }
+					},
+					bottom: {
+						style: "thin",
+						color: { rgb: "7DD3FC" }
+					},
+					left: {
+						style: "thin",
+						color: { rgb: "7DD3FC" }
+					},
+					right: {
+						style: "thin",
+						color: { rgb: "7DD3FC" }
+					}
+				}
+			}
+		}]);
+		layoutRowHeights.push({ hpt: 17 });
+	} else {
+		layoutRows.push([
+			{
+				v: `OK (${t.timeStudy.actionNormal})`,
+				t: "s",
+				s: {
+					font: {
+						name: "Calibri",
+						sz: 9,
+						bold: true,
+						color: { rgb: "15803D" }
+					},
+					fill: { fgColor: { rgb: "ECFDF5" } },
+					alignment: {
+						horizontal: "center",
+						vertical: "center"
+					},
+					border: {
+						top: {
+							style: "thin",
+							color: { rgb: "86EFAC" }
+						},
+						bottom: {
+							style: "thin",
+							color: { rgb: "86EFAC" }
+						},
+						left: {
+							style: "thin",
+							color: { rgb: "86EFAC" }
+						},
+						right: {
+							style: "thin",
+							color: { rgb: "86EFAC" }
+						}
+					}
+				}
+			},
+			{
+				v: `BTL (${t.timeStudy.actionBottleneck})`,
+				t: "s",
+				s: {
+					font: {
+						name: "Calibri",
+						sz: 9,
+						bold: true,
+						color: { rgb: "B45309" }
+					},
+					fill: { fgColor: { rgb: "FFFBEB" } },
+					alignment: {
+						horizontal: "center",
+						vertical: "center"
+					},
+					border: {
+						top: {
+							style: "thin",
+							color: { rgb: "FCD34D" }
+						},
+						bottom: {
+							style: "thin",
+							color: { rgb: "FCD34D" }
+						},
+						left: {
+							style: "thin",
+							color: { rgb: "FCD34D" }
+						},
+						right: {
+							style: "thin",
+							color: { rgb: "FCD34D" }
+						}
+					}
+				}
+			},
+			{
+				v: "",
+				t: "s"
+			},
+			{
+				v: "",
+				t: "s"
+			},
+			{
+				v: "",
+				t: "s"
+			},
+			{
+				v: "",
+				t: "s"
+			},
+			{
+				v: "",
+				t: "s"
+			},
+			{
+				v: "Top 3 (Bottleneck)",
+				t: "s",
+				s: {
+					font: {
+						name: "Calibri",
+						sz: 9,
+						bold: true,
+						color: { rgb: "BE123C" }
+					},
+					fill: { fgColor: { rgb: "FFF1F2" } },
+					alignment: {
+						horizontal: "center",
+						vertical: "center"
+					},
+					border: {
+						top: {
+							style: "thin",
+							color: { rgb: "FDA4AF" }
+						},
+						bottom: {
+							style: "thin",
+							color: { rgb: "FDA4AF" }
+						},
+						left: {
+							style: "thin",
+							color: { rgb: "FDA4AF" }
+						},
+						right: {
+							style: "thin",
+							color: { rgb: "FDA4AF" }
+						}
+					}
+				}
+			},
+			{
+				v: `CMB (${t.timeStudy.actionCombine})`,
+				t: "s",
+				s: {
+					font: {
+						name: "Calibri",
+						sz: 9,
+						bold: true,
+						color: { rgb: "0369A1" }
+					},
+					fill: { fgColor: { rgb: "F0F9FF" } },
+					alignment: {
+						horizontal: "center",
+						vertical: "center"
+					},
+					border: {
+						top: {
+							style: "thin",
+							color: { rgb: "7DD3FC" }
+						},
+						bottom: {
+							style: "thin",
+							color: { rgb: "7DD3FC" }
+						},
+						left: {
+							style: "thin",
+							color: { rgb: "7DD3FC" }
+						},
+						right: {
+							style: "thin",
+							color: { rgb: "7DD3FC" }
+						}
+					}
+				}
+			}
+		]);
+		layoutRowHeights.push({ hpt: 18 });
+	}
+	layoutRows.push([]);
+	layoutRowHeights.push({ hpt: 8 });
+	const gridStartRow = layoutRows.length;
+	const splitIdx = Math.floor(flow.rows / 2);
+	const diagStartRow = gridStartRow;
+	const diagEndRow = gridStartRow + (flow.rows - 1) * 4 + 2;
+	for (let r = 0; r < flow.rows; r++) {
+		const leftStep = flow.leftSteps[r];
+		const leftColKey = flow.isSingle ? "center" : "left";
+		const leftCard = buildLayoutCardCells({
+			cycle: cycles[leftStep],
+			stepIndex: leftStep,
+			isStart: flow.startPositions.has(`${leftColKey}-${r}`),
+			isEnd: flow.endPositions.has(`${leftColKey}-${r}`),
+			taktSec,
+			avgSec,
+			unit,
+			top3Set,
+			pcsPerHourShort: t.timeStudy.pcsPerHourShort
+		});
+		const curRow = layoutRows.length;
+		if (flow.isSingle) {
+			const isTopHead = r === 0;
+			layoutRows.push([
+				leftCard.row0Left,
+				leftCard.row0Right,
+				isTopHead ? {
+					v: "▲",
+					t: "s",
+					s: {
+						font: arrowTipFont,
+						alignment: {
+							horizontal: "center",
+							vertical: "bottom"
+						}
+					}
+				} : {
+					v: "",
+					t: "s",
+					s: { border: { right: blueLine } }
+				},
+				{
+					v: "",
+					t: "s"
+				}
+			]);
+			if (isTopHead) layoutMerges.push({
+				s: {
+					r: curRow,
+					c: 2
+				},
+				e: {
+					r: curRow,
+					c: 3
+				}
+			});
+			layoutRowHeights.push({ hpt: 16 });
+			layoutRows.push([
+				leftCard.row1Left,
+				leftCard.row1Right,
+				{
+					v: "",
+					t: "s",
+					s: { border: { right: blueLine } }
+				},
+				{
+					v: "",
+					t: "s"
+				}
+			]);
+			layoutRowHeights.push({ hpt: 18 });
+			layoutRows.push([
+				leftCard.row2Left,
+				leftCard.row2Right,
+				{
+					v: "",
+					t: "s",
+					s: { border: { right: blueLine } }
+				},
+				{
+					v: "",
+					t: "s"
+				}
+			]);
+			layoutRowHeights.push({ hpt: 15 });
+			if (r < flow.rows - 1) {
+				layoutRows.push([
+					{
+						v: "",
+						t: "s"
+					},
+					{
+						v: "",
+						t: "s"
+					},
+					{
+						v: "",
+						t: "s",
+						s: { border: { right: blueLine } }
+					},
+					{
+						v: "",
+						t: "s"
+					}
+				]);
+				layoutRowHeights.push({ hpt: 7 });
+			}
+		} else {
+			const rightStep = flow.rightSteps[r];
+			const rightCard = buildLayoutCardCells({
+				cycle: cycles[rightStep],
+				stepIndex: rightStep,
+				isStart: flow.startPositions.has(`right-${r}`),
+				isEnd: flow.endPositions.has(`right-${r}`),
+				taktSec,
+				avgSec,
+				unit,
+				top3Set,
+				pcsPerHourShort: t.timeStudy.pcsPerHourShort
+			});
+			const makeAisleCells = (sub) => {
+				const cRow = curRow + sub;
+				let leftTip = null;
+				let hasLeftShaft = true;
+				let rightTip = null;
+				let hasRightShaft = true;
+				let hasHorizBridge = false;
+				let diagCell = {
+					v: "",
+					t: "s"
+				};
+				if (templateId === "zigzag") {
+					hasLeftShaft = false;
+					hasRightShaft = false;
+					if (cRow >= diagStartRow && cRow <= diagEndRow) diagCell = {
+						v: cRow === diagEndRow ? "↘" : "",
+						t: "s",
+						s: {
+							font: {
+								name: "Calibri",
+								sz: 10,
+								bold: true,
+								color: { rgb: "2563EB" }
+							},
+							alignment: {
+								horizontal: "right",
+								vertical: "bottom"
+							},
+							border: {
+								diagonal: blueLine,
+								diagonalDown: true
+							}
+						}
+					};
+				} else if (templateId === "ushape") {
+					if (r === 0 && sub === 0) {
+						rightTip = "up";
+						hasRightShaft = false;
+					}
+					if (r === flow.rows - 1 && sub === 2) {
+						leftTip = "down";
+						hasLeftShaft = false;
+					}
+					if (r === flow.rows - 1 && sub === 2) hasHorizBridge = true;
+				} else if (templateId === "double") {
+					if (r === 0 && sub === 0) {
+						leftTip = "up";
+						hasLeftShaft = false;
+						rightTip = "up";
+						hasRightShaft = false;
+					}
+					if (r === 0 && sub === 1) hasHorizBridge = true;
+				} else {
+					if (r === 0 && sub === 0) {
+						rightTip = "up";
+						hasRightShaft = false;
+					}
+					if (r === splitIdx - 1 && sub === 2) {
+						leftTip = "down";
+						hasLeftShaft = false;
+					}
+					if (r === splitIdx - 1 && sub === 3) hasLeftShaft = false;
+					if (r === splitIdx && sub === 0) {
+						leftTip = "up";
+						hasLeftShaft = false;
+					}
+					if (r === splitIdx && sub === 1) hasHorizBridge = true;
+				}
+				let cCell = {
+					v: "",
+					t: "s",
+					s: hasLeftShaft ? { border: { right: blueLine } } : {}
+				};
+				let dCell = {
+					v: "",
+					t: "s",
+					s: hasHorizBridge ? { border: { top: blueLine } } : {}
+				};
+				if (leftTip) {
+					cCell = {
+						v: leftTip === "up" ? "▲" : "▼",
+						t: "s",
+						s: {
+							font: arrowTipFont,
+							alignment: {
+								horizontal: "center",
+								vertical: leftTip === "up" ? "bottom" : "top"
+							}
+						}
+					};
+					dCell = {
+						v: "",
+						t: "s"
+					};
+					layoutMerges.push({
+						s: {
+							r: cRow,
+							c: 2
+						},
+						e: {
+							r: cRow,
+							c: 3
+						}
+					});
+				}
+				let eCell = diagCell;
+				if (hasHorizBridge) eCell = {
+					v: "▶",
+					t: "s",
+					s: {
+						font: {
+							name: "Calibri",
+							sz: 9,
+							bold: true,
+							color: { rgb: "2563EB" }
+						},
+						alignment: {
+							horizontal: "right",
+							vertical: "top"
+						},
+						border: { top: blueLine }
+					}
+				};
+				let fCell = {
+					v: "",
+					t: "s",
+					s: hasRightShaft ? hasHorizBridge ? { border: {
+						top: blueLine,
+						right: blueLine
+					} } : { border: { right: blueLine } } : hasHorizBridge ? { border: { top: blueLine } } : {}
+				};
+				let gCell = {
+					v: "",
+					t: "s"
+				};
+				if (rightTip) {
+					fCell = {
+						v: "▲",
+						t: "s",
+						s: {
+							font: arrowTipFont,
+							alignment: {
+								horizontal: "center",
+								vertical: "bottom"
+							}
+						}
+					};
+					gCell = {
+						v: "",
+						t: "s"
+					};
+					layoutMerges.push({
+						s: {
+							r: cRow,
+							c: 5
+						},
+						e: {
+							r: cRow,
+							c: 6
+						}
+					});
+				}
+				return [
+					cCell,
+					dCell,
+					eCell,
+					fCell,
+					gCell
+				];
+			};
+			const a0 = makeAisleCells(0);
+			layoutRows.push([
+				leftCard.row0Left,
+				leftCard.row0Right,
+				...a0,
+				rightCard.row0Left,
+				rightCard.row0Right
+			]);
+			layoutRowHeights.push({ hpt: 16 });
+			const a1 = makeAisleCells(1);
+			layoutRows.push([
+				leftCard.row1Left,
+				leftCard.row1Right,
+				...a1,
+				rightCard.row1Left,
+				rightCard.row1Right
+			]);
+			layoutRowHeights.push({ hpt: 18 });
+			const a2 = makeAisleCells(2);
+			layoutRows.push([
+				leftCard.row2Left,
+				leftCard.row2Right,
+				...a2,
+				rightCard.row2Left,
+				rightCard.row2Right
+			]);
+			layoutRowHeights.push({ hpt: 15 });
+			if (r < flow.rows - 1) {
+				const a3 = makeAisleCells(3);
+				layoutRows.push([
+					{
+						v: "",
+						t: "s"
+					},
+					{
+						v: "",
+						t: "s"
+					},
+					...a3,
+					{
+						v: "",
+						t: "s"
+					},
+					{
+						v: "",
+						t: "s"
+					}
+				]);
+				layoutRowHeights.push({ hpt: 7 });
+			}
+		}
+	}
+	if (!flow.isSingle && templateId === "zigzag") layoutMerges.push({
+		s: {
+			r: diagStartRow,
+			c: 4
+		},
+		e: {
+			r: diagEndRow,
+			c: 4
+		}
+	});
+	const wsLayout = import_xlsx_min.utils.aoa_to_sheet(layoutRows);
+	wsLayout["!merges"] = layoutMerges;
+	wsLayout["!cols"] = flow.isSingle ? [
+		{ wch: 26 },
+		{ wch: 16 },
+		{ wch: 1.8 },
+		{ wch: 1.8 }
+	] : [
+		{ wch: 24 },
+		{ wch: 15 },
+		{ wch: 1.8 },
+		{ wch: 1.8 },
+		{ wch: 5.5 },
+		{ wch: 1.8 },
+		{ wch: 1.8 },
+		{ wch: 24 },
+		{ wch: 15 }
+	];
+	wsLayout["!rows"] = layoutRowHeights;
+	const wb = import_xlsx_min.utils.book_new();
+	import_xlsx_min.utils.book_append_sheet(wb, ws, "Cycle Time");
+	import_xlsx_min.utils.book_append_sheet(wb, wsLayout, "Layout");
+	const safeLine = (state.settings.workstationArea || "Report").replace(/[^a-zA-Z0-9_-]+/g, "_");
+	import_xlsx_min.writeFile(wb, `Report_Cycle_Time_${safeLine}.xlsx`);
 }
 // src/components/Modal.tsx
 var Modal = ({ open, title, onClose, children }) => {
@@ -38949,6 +39985,7 @@ var DonateView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 			setRestoring(false);
 		}
 	};
+	const cartCount = state.shopState.cart.reduce((sum, item) => sum + item.qty, 0);
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: "pt-3 pb-4 space-y-3.5 max-w-3xl mx-auto",
 		children: [
@@ -38965,12 +40002,24 @@ var DonateView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 							t.common.home
 						]
 					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
-						className: "text-sm font-bold text-[#1E242B] truncate",
-						children: t.donate.title
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex items-center p-1 rounded-xl bg-[#EFECE6] border border-[#D5D2CA]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							type: "button",
+							className: "px-3 py-1.5 rounded-lg text-xs font-bold bg-[#1E242B] text-[#F6F5F0] shadow-xs",
+							children: t.home.donateTitle
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							type: "button",
+							onClick: () => onNavigate("shop"),
+							className: "px-3 py-1.5 rounded-lg text-xs font-semibold text-[#5A626A] hover:text-[#1E242B] flex items-center gap-1.5 transition-colors",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.home.shopTitle }), cartCount > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: "px-1.5 py-0.2 rounded-full bg-[#EE4D2D] text-white text-[9.5px] font-bold tabular-nums",
+								children: cartCount
+							})]
+						})]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-						className: "px-2.5 py-1 rounded-lg bg-[#EFECE6] border border-[#D5D2CA] text-[10.5px] font-semibold text-[#5A626A] font-mono-tabular shrink-0",
+						className: "hidden sm:inline-flex px-2.5 py-1 rounded-lg bg-[#EFECE6] border border-[#D5D2CA] text-[10.5px] font-semibold text-[#5A626A] font-mono-tabular shrink-0",
 						children: t.donate.supportersCount(state.donateState.totalSupportedCount)
 					})
 				]
@@ -39385,6 +40434,35 @@ var HomeView = ({ state, onNavigate, onShowToast }) => {
 	const isDark = !state.timeStudyLightMode;
 	const lang = state.settings.language || "id";
 	const t = getTranslator(lang);
+	const [qsRunning, setQsRunning] = (0, import_react.useState)(false);
+	const [qsElapsedMs, setQsElapsedMs] = (0, import_react.useState)(0);
+	const qsStartRef = (0, import_react.useRef)(0);
+	const qsIntervalRef = (0, import_react.useRef)(null);
+	(0, import_react.useEffect)(() => {
+		return () => {
+			if (qsIntervalRef.current !== null) window.clearInterval(qsIntervalRef.current);
+		};
+	}, []);
+	const handleQuickStart = () => {
+		if (qsRunning) return;
+		setQsElapsedMs(0);
+		qsStartRef.current = performance.now();
+		setQsRunning(true);
+		if (qsIntervalRef.current !== null) window.clearInterval(qsIntervalRef.current);
+		qsIntervalRef.current = window.setInterval(() => {
+			setQsElapsedMs(performance.now() - qsStartRef.current);
+		}, 30);
+	};
+	const handleQuickStop = () => {
+		if (!qsRunning) return;
+		const finalMs = performance.now() - qsStartRef.current;
+		setQsElapsedMs(finalMs);
+		setQsRunning(false);
+		if (qsIntervalRef.current !== null) {
+			window.clearInterval(qsIntervalRef.current);
+			qsIntervalRef.current = null;
+		}
+	};
 	const mainCardClass = isDark ? "w-full px-4 py-3.5 min-h-[68px] bg-[#0E131F] hover:bg-[#161E2E] border border-[#1E293B] rounded-[14px] flex items-center justify-between text-left group transition-all active:scale-[0.985]" : "w-full px-4 py-3.5 min-h-[68px] bg-[#EFECE6] hover:bg-[#E7E3DB] border border-[#D5D2CA] rounded-[14px] flex items-center justify-between text-left group transition-all active:scale-[0.985]";
 	const subCardClass = isDark ? "w-full px-4 py-3.5 min-h-[64px] bg-[#0E131F] hover:bg-[#161E2E] border border-[#1E293B] rounded-[14px] flex items-center justify-between text-left group transition-all active:scale-[0.985]" : "w-full px-4 py-3.5 min-h-[64px] bg-[#EFECE6] hover:bg-[#E7E3DB] border border-[#D5D2CA] rounded-[14px] flex items-center justify-between text-left group transition-all active:scale-[0.985]";
 	const iconClass = `w-10 h-10 shrink-0 transition-all ${isDark ? "text-[#E2E8F0] home-dark-logo-glow" : "text-[#2C353F]"}`;
@@ -39392,208 +40470,240 @@ var HomeView = ({ state, onNavigate, onShowToast }) => {
 	const subTitleClass = `text-[11px] ${isDark ? "text-[#94A3B8]" : "text-[#666E76]"}`;
 	const arrowClass = `w-4 h-4 group-hover:translate-x-0.5 transition-transform shrink-0 ${isDark ? "text-[#64748B]" : "text-[#7A828A]"}`;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "max-w-4xl mx-auto pt-3 sm:pt-6 pb-4",
-		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-			className: "text-center mb-5 sm:mb-7",
-			children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "inline-flex items-center justify-center gap-2 flex-wrap",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
-					className: `text-[24px] sm:text-[30px] font-bold tracking-tight leading-tight ${isDark ? "text-[#F8FAFC]" : "text-[#1E242B]"}`,
-					children: "Time & Motion Study"
-				}), state.monetization?.adFreeUnlocked && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-					className: "px-2 py-0.5 rounded-full bg-[#DCFCE7] border border-[#A7F3D0] text-[#15803D] text-[10px] font-extrabold tracking-wide",
-					children: "PRO"
-				})]
-			})
-		}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-			className: "space-y-3",
-			children: [
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3",
+		className: "max-w-4xl mx-auto pt-2 sm:pt-4 pb-4",
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "mb-8 sm:mb-10",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					className: "text-center mb-1.5",
+					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: `text-[10.5px] font-extrabold tracking-wider uppercase ${isDark ? "text-[#94A3B8]" : "text-[#5A626A]"}`,
+						children: "Quick Stopwatch"
+					})
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: `rounded-[14px] border px-3 py-2.5 sm:px-4 sm:py-3 flex items-center justify-between gap-2 ${isDark ? "bg-[#0E131F] border-[#1E293B]" : "bg-[#EFECE6] border-[#D5D2CA]"}`,
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 							type: "button",
-							onClick: () => onNavigate("timestudy"),
-							className: mainCardClass,
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center gap-3 sm:gap-2.5 lg:gap-3.5 min-w-0",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
-									className: iconClass,
-									viewBox: "0 0 48 48",
-									fill: "none",
-									stroke: "currentColor",
-									strokeWidth: "1.6",
-									strokeLinecap: "round",
-									strokeLinejoin: "round",
-									children: [
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-											x: "20",
-											y: "5",
-											width: "6",
-											height: "3",
-											rx: "1"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "23",
-											y1: "8",
-											x2: "23",
-											y2: "11"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "33",
-											y1: "11",
-											x2: "35.5",
-											y2: "8.5"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "34.5",
-											y1: "7.5",
-											x2: "36.5",
-											y2: "9.5"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M36.5 27.5A14 14 0 1 1 23 11a14 14 0 0 1 13.8 11.5" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "23",
-											y1: "14",
-											x2: "23",
-											y2: "15.8"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "12",
-											y1: "25",
-											x2: "13.8",
-											y2: "25"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "23",
-											y1: "36",
-											x2: "23",
-											y2: "34.2"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polyline", { points: "23 18 23 25 27.5 22.5" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
-											cx: "34.5",
-											cy: "34.5",
-											r: "3"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M34.5 28.5v1.8M34.5 38.7v1.8M28.5 34.5h1.8M38.7 34.5h1.8M30.3 30.3l1.3 1.3M37.4 37.4l1.3 1.3M38.7 30.3l-1.3 1.3M31.6 37.4l-1.3 1.3" })
-									]
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "min-w-0",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: titleClass,
-										children: t.home.timeStudyTitle
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: subTitleClass,
-										children: t.home.timeStudySub
-									})]
-								})]
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowRight, { className: arrowClass })]
+							onClick: handleQuickStop,
+							disabled: !qsRunning,
+							className: `h-9 px-3 sm:px-3.5 rounded-lg text-[11px] font-extrabold tracking-wide flex items-center justify-center gap-1.5 shrink-0 transition-all active:scale-[0.97] ${qsRunning ? "bg-[#EF4444] hover:bg-[#DC2626] text-white" : isDark ? "bg-[#161E2E] text-[#475569] border border-[#1E293B] cursor-not-allowed" : "bg-[#E7E3DB] text-[#94A3B8] border border-[#D5D2CA] cursor-not-allowed"}`,
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Square, { className: "w-3 h-3 fill-current shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.common.stop })]
+						}),
+						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+							className: `text-[22px] sm:text-[28px] font-extrabold font-mono-tabular leading-none tracking-tight text-center ${qsRunning ? isDark ? "text-[#10B981]" : "text-[#2E7D5B]" : qsElapsedMs > 0 ? isDark ? "text-[#FBBF24]" : "text-[#C27803]" : isDark ? "text-[#F8FAFC]" : "text-[#1E242B]"}`,
+							children: formatMs(qsElapsedMs)
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 							type: "button",
-							onClick: () => onNavigate("motionstudy"),
-							className: mainCardClass,
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center gap-3 sm:gap-2.5 lg:gap-3.5 min-w-0",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
-									className: iconClass,
-									viewBox: "0 0 48 48",
-									fill: "none",
-									stroke: "currentColor",
-									strokeWidth: "1.6",
-									strokeLinecap: "round",
-									strokeLinejoin: "round",
-									children: [
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M5.2 15.5c-.4-2.2.3-4.3 1.8-5.8" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M9.8 34.5l-1-4-4-5a1.55 1.55 0 0 1 2.4-1.9l2.4 2.6-1-12.4a1.45 1.45 0 0 1 2.85-.4l.75 8.1.1-10.9a1.5 1.5 0 0 1 3 0l.2 10.6.6-9a1.45 1.45 0 0 1 2.85.4l-.55 9.8 1.2-6.6a1.35 1.35 0 0 1 2.6.7l-1.2 10.3-1.8 7.7" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M11 28.5c2.1-1.3 4.9-1.3 7 0" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M9.5 34.5h10v4.3a1.2 1.2 0 0 1-1.2 1.2h-7.6a1.2 1.2 0 0 1-1.2-1.2v-4.3z" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "9.5",
-											y1: "37.2",
-											x2: "19.5",
-											y2: "37.2"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M26.2 26.2v-4.2a1.7 1.7 0 0 1 3.4 0v3.4" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M29.6 25.4v-4.6a1.75 1.75 0 0 1 3.5 0v4.6" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M33.1 25.4v-3.9a1.7 1.7 0 0 1 3.4 0v5a1.7 1.7 0 0 1-1.7 1.7" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M36.5 26.5v-3.5a1.65 1.65 0 0 1 3.3 0v3.8a1.65 1.65 0 0 1-3.3 0" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M29.2 34.5c-1.8-1.1-3-3-3-5.3 0-2.3 1.7-3.8 4.2-3.8h4.2a1.7 1.7 0 0 1 0 3.4h-4.1c-1 0-1.6.5-1.6 1.3" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M39.8 24.4c1.3.7 2 2.2 2 4.5 0 2.4-.9 4.3-2.4 5.6" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M32 31.4c2.4.4 4.6-.3 6.2-1.6" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M29.2 34.5h10.2v4.3a1.2 1.2 0 0 1-1.2 1.2h-7.8a1.2 1.2 0 0 1-1.2-1.2v-4.3z" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "29.2",
-											y1: "37.2",
-											x2: "39.4",
-											y2: "37.2"
-										})
-									]
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "min-w-0",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: titleClass,
-										children: t.home.motionStudyTitle
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: subTitleClass,
-										children: t.home.motionStudySub
-									})]
-								})]
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowRight, { className: arrowClass })]
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-							type: "button",
-							onClick: () => onNavigate("transportation"),
-							className: mainCardClass,
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "flex items-center gap-3 sm:gap-2.5 lg:gap-3.5 min-w-0",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
-									className: iconClass,
-									viewBox: "0 0 48 48",
-									fill: "none",
-									stroke: "currentColor",
-									strokeWidth: "1.6",
-									strokeLinecap: "round",
-									strokeLinejoin: "round",
-									children: [
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
-											cx: "14",
-											cy: "14",
-											r: "5.5"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", { points: "14,10.3 15.4,14 14,17.7 12.6,14" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
-											cx: "11.5",
-											cy: "34.5",
-											r: "3"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M14.5 34.5H24V22.5h5.2" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polyline", { points: "26.8 20 29.6 22.5 26.8 25" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M36.5 28.5s-5-4.9-5-9a5 5 0 1 1 10 0c0 4.1-5 9-5 9z" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
-											cx: "36.5",
-											cy: "19.5",
-											r: "1.5"
-										})
-									]
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "min-w-0",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: titleClass,
-										children: t.home.transportationTitle
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: subTitleClass,
-										children: t.home.transportationSub
-									})]
-								})]
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowRight, { className: arrowClass })]
+							onClick: handleQuickStart,
+							disabled: qsRunning,
+							className: `h-9 px-3 sm:px-3.5 rounded-lg text-[11px] font-extrabold tracking-wide flex items-center justify-center gap-1.5 shrink-0 transition-all active:scale-[0.97] ${qsRunning ? isDark ? "bg-[#161E2E] text-[#475569] border border-[#1E293B] cursor-not-allowed" : "bg-[#E7E3DB] text-[#94A3B8] border border-[#D5D2CA] cursor-not-allowed" : "bg-[#10B981] hover:bg-[#059669] text-[#052E16]"}`,
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Play, { className: "w-3.5 h-3.5 fill-current shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.common.start })]
 						})
 					]
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+				})]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "text-center mb-5 sm:mb-7",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "inline-flex items-center justify-center gap-2 flex-wrap",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
+						className: `text-[24px] sm:text-[30px] font-bold tracking-tight leading-tight ${isDark ? "text-[#F8FAFC]" : "text-[#1E242B]"}`,
+						children: "Time & Motion Study"
+					}), state.monetization?.adFreeUnlocked && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+						className: "px-2 py-0.5 rounded-full bg-[#DCFCE7] border border-[#A7F3D0] text-[#15803D] text-[10px] font-extrabold tracking-wide",
+						children: "PRO"
+					})]
+				})
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "space-y-3",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "grid grid-cols-1 sm:grid-cols-3 gap-2.5 sm:gap-3",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "button",
+								onClick: () => onNavigate("timestudy"),
+								className: mainCardClass,
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-center gap-3 sm:gap-2.5 lg:gap-3.5 min-w-0",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
+										className: iconClass,
+										viewBox: "0 0 48 48",
+										fill: "none",
+										stroke: "currentColor",
+										strokeWidth: "1.6",
+										strokeLinecap: "round",
+										strokeLinejoin: "round",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+												x: "20",
+												y: "5",
+												width: "6",
+												height: "3",
+												rx: "1"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+												x1: "23",
+												y1: "8",
+												x2: "23",
+												y2: "11"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+												x1: "33",
+												y1: "11",
+												x2: "35.5",
+												y2: "8.5"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+												x1: "34.5",
+												y1: "7.5",
+												x2: "36.5",
+												y2: "9.5"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M36.5 27.5A14 14 0 1 1 23 11a14 14 0 0 1 13.8 11.5" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+												x1: "23",
+												y1: "14",
+												x2: "23",
+												y2: "15.8"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+												x1: "12",
+												y1: "25",
+												x2: "13.8",
+												y2: "25"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+												x1: "23",
+												y1: "36",
+												x2: "23",
+												y2: "34.2"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polyline", { points: "23 18 23 25 27.5 22.5" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
+												cx: "34.5",
+												cy: "34.5",
+												r: "3"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M34.5 28.5v1.8M34.5 38.7v1.8M28.5 34.5h1.8M38.7 34.5h1.8M30.3 30.3l1.3 1.3M37.4 37.4l1.3 1.3M38.7 30.3l-1.3 1.3M31.6 37.4l-1.3 1.3" })
+										]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "min-w-0",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: titleClass,
+											children: t.home.timeStudyTitle
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: subTitleClass,
+											children: t.home.timeStudySub
+										})]
+									})]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowRight, { className: arrowClass })]
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "button",
+								onClick: () => onNavigate("motionstudy"),
+								className: mainCardClass,
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-center gap-3 sm:gap-2.5 lg:gap-3.5 min-w-0",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
+										className: iconClass,
+										viewBox: "0 0 48 48",
+										fill: "none",
+										stroke: "currentColor",
+										strokeWidth: "1.6",
+										strokeLinecap: "round",
+										strokeLinejoin: "round",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M5.2 15.5c-.4-2.2.3-4.3 1.8-5.8" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M9.8 34.5l-1-4-4-5a1.55 1.55 0 0 1 2.4-1.9l2.4 2.6-1-12.4a1.45 1.45 0 0 1 2.85-.4l.75 8.1.1-10.9a1.5 1.5 0 0 1 3 0l.2 10.6.6-9a1.45 1.45 0 0 1 2.85.4l-.55 9.8 1.2-6.6a1.35 1.35 0 0 1 2.6.7l-1.2 10.3-1.8 7.7" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M11 28.5c2.1-1.3 4.9-1.3 7 0" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M9.5 34.5h10v4.3a1.2 1.2 0 0 1-1.2 1.2h-7.6a1.2 1.2 0 0 1-1.2-1.2v-4.3z" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+												x1: "9.5",
+												y1: "37.2",
+												x2: "19.5",
+												y2: "37.2"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M26.2 26.2v-4.2a1.7 1.7 0 0 1 3.4 0v3.4" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M29.6 25.4v-4.6a1.75 1.75 0 0 1 3.5 0v4.6" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M33.1 25.4v-3.9a1.7 1.7 0 0 1 3.4 0v5a1.7 1.7 0 0 1-1.7 1.7" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M36.5 26.5v-3.5a1.65 1.65 0 0 1 3.3 0v3.8a1.65 1.65 0 0 1-3.3 0" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M29.2 34.5c-1.8-1.1-3-3-3-5.3 0-2.3 1.7-3.8 4.2-3.8h4.2a1.7 1.7 0 0 1 0 3.4h-4.1c-1 0-1.6.5-1.6 1.3" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M39.8 24.4c1.3.7 2 2.2 2 4.5 0 2.4-.9 4.3-2.4 5.6" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M32 31.4c2.4.4 4.6-.3 6.2-1.6" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M29.2 34.5h10.2v4.3a1.2 1.2 0 0 1-1.2 1.2h-7.8a1.2 1.2 0 0 1-1.2-1.2v-4.3z" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+												x1: "29.2",
+												y1: "37.2",
+												x2: "39.4",
+												y2: "37.2"
+											})
+										]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "min-w-0",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: titleClass,
+											children: t.home.motionStudyTitle
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: subTitleClass,
+											children: t.home.motionStudySub
+										})]
+									})]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowRight, { className: arrowClass })]
+							}),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+								type: "button",
+								onClick: () => onNavigate("transportation"),
+								className: mainCardClass,
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex items-center gap-3 sm:gap-2.5 lg:gap-3.5 min-w-0",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
+										className: iconClass,
+										viewBox: "0 0 48 48",
+										fill: "none",
+										stroke: "currentColor",
+										strokeWidth: "1.6",
+										strokeLinecap: "round",
+										strokeLinejoin: "round",
+										children: [
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
+												cx: "14",
+												cy: "14",
+												r: "5.5"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", { points: "14,10.3 15.4,14 14,17.7 12.6,14" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
+												cx: "11.5",
+												cy: "34.5",
+												r: "3"
+											}),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M14.5 34.5H24V22.5h5.2" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polyline", { points: "26.8 20 29.6 22.5 26.8 25" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M36.5 28.5s-5-4.9-5-9a5 5 0 1 1 10 0c0 4.1-5 9-5 9z" }),
+											/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
+												cx: "36.5",
+												cy: "19.5",
+												r: "1.5"
+											})
+										]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "min-w-0",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: titleClass,
+											children: t.home.transportationTitle
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: subTitleClass,
+											children: t.home.transportationSub
+										})]
+									})]
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowRight, { className: arrowClass })]
+							})
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 						type: "button",
 						onClick: () => onNavigate("donate"),
 						className: subCardClass,
@@ -39608,66 +40718,32 @@ var HomeView = ({ state, onNavigate, onShowToast }) => {
 								strokeLinecap: "round",
 								strokeLinejoin: "round",
 								children: [
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M24 23.5c-4.5-3.4-8-6.4-8-9.8a4.5 4.5 0 0 1 8-2.8 4.5 4.5 0 0 1 8 2.8c0 3.4-3.5 6.4-8 9.8z" }),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M9 31h8.5l4.5 2.5h7.5a2.5 2.5 0 0 1 0 5H21l-5-2H9v-5.5z" }),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M29.5 34.5l6.5-3a2.2 2.2 0 0 1 2.8 1.2c.4 1-.1 2.2-1.1 2.7l-8.2 3.8a5 5 0 0 1-3.8.2L16 36.5" })
-								]
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: "min-w-0",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-									className: titleClass,
-									children: t.home.donateTitle
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-									className: subTitleClass,
-									children: t.home.donateSub
-								})]
-							})]
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowRight, { className: arrowClass })]
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
-						type: "button",
-						onClick: () => onNavigate("shop"),
-						className: subCardClass,
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "flex items-center gap-3 min-w-0",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
-								className: iconClass,
-								viewBox: "0 0 48 48",
-								fill: "none",
-								stroke: "currentColor",
-								strokeWidth: "1.6",
-								strokeLinecap: "round",
-								strokeLinejoin: "round",
-								children: [
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M12 17h24l2 22H10l2-22z" }),
 									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M18 17v-3a6 6 0 0 1 12 0v3" }),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
-										cx: "19",
-										cy: "23",
-										r: "1",
-										fill: "currentColor"
-									}),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
-										cx: "29",
-										cy: "23",
-										r: "1",
-										fill: "currentColor"
-									}),
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M19 27c1.5 2.2 8.5 2.2 10 0" })
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M24 32.2c-3.5-2.6-6.2-4.9-6.2-7.5a3.5 3.5 0 0 1 6.2-2.2 3.5 3.5 0 0 1 6.2 2.2c0 2.6-2.7 4.9-6.2 7.5z" })
 								]
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 								className: "min-w-0",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "flex items-center gap-2",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+									className: "flex items-center gap-2 flex-wrap",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 										className: titleClass,
-										children: t.home.shopTitle
+										children: [
+											t.home.donateTitle,
+											" & ",
+											t.home.shopTitle
+										]
 									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 										className: "px-1.5 py-0.5 text-[9.5px] font-bold rounded bg-[#EE4D2D] text-white",
 										children: t.home.shopMerchBadge
 									})]
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 									className: subTitleClass,
-									children: t.home.shopSub
+									children: [
+										t.home.donateSub,
+										" • ",
+										t.home.shopSub
+									]
 								})]
 							})]
 						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -39677,14 +40753,14 @@ var HomeView = ({ state, onNavigate, onShowToast }) => {
 								children: cartCount
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowRight, { className: arrowClass })]
 						})]
-					})]
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)(PWAInstallButton, {
-					language: lang,
-					onInstalledToast: onShowToast
-				})
-			]
-		})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)(PWAInstallButton, {
+						language: lang,
+						onInstalledToast: onShowToast
+					})
+				]
+			})
+		]
 	});
 };
 // src/components/MotionStudyView.tsx
@@ -41637,7 +42713,7 @@ var MotionStudyView = ({ state, onUpdateState, onNavigate, onShowToast, section 
 		className: "pt-2.5 sm:pt-3 pb-3 sm:pb-4 space-y-2.5 sm:space-y-3",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: `sticky top-0 z-30 -mt-2.5 sm:-mt-3 pt-2 sm:pt-2.5 -mx-4 sm:-mx-6 px-2.5 sm:px-6 pb-2 sm:pb-2.5 border-b backdrop-blur-md md:rounded-t-[20px] flex items-center justify-between gap-1.5 sm:gap-2 ${isLight ? "bg-[#F6F5F0]/95 border-[#D5D2CA]" : "bg-[#090D16]/95 border-[#1E293B]"}`,
+				className: `sticky top-0 z-30 -mt-2.5 pt-2.5 -mx-4 sm:-mx-6 px-3 sm:px-6 pb-2.5 border-b backdrop-blur-md md:rounded-t-[20px] flex items-center justify-between gap-1.5 sm:gap-2 ${isLight ? "bg-[#F6F5F0]/95 border-[#D5D2CA]" : "bg-[#090D16]/95 border-[#1E293B]"}`,
 				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "flex items-center gap-1.5 sm:gap-2 min-w-0",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
@@ -41648,13 +42724,10 @@ var MotionStudyView = ({ state, onUpdateState, onNavigate, onShowToast, section 
 						},
 						"aria-label": t.common.home,
 						title: t.common.home,
-						className: `w-8 h-8 sm:w-9 sm:h-9 rounded-lg flex items-center justify-center shrink-0 border transition-colors ${isLight ? "bg-[#EFECE6] hover:bg-[#E7E3DB] border-[#D5D2CA] text-[#1E242B]" : "bg-[#161E2E] hover:bg-[#1E293B] border-[#2D3B55] text-[#E2E8F0]"}`,
-						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(House, { className: "w-4 h-4" })
-					}), activeSection === "transportation" ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-						className: `text-[11px] sm:text-sm font-bold tracking-tight truncate ${isLight ? "text-[#1E242B]" : "text-[#F8FAFC]"}`,
-						children: t.motionStudy.tabTransport
-					}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-						className: `inline-grid grid-cols-2 p-0.5 rounded-lg border gap-0.5 ${isLight ? "bg-[#EFECE6] border-[#D5D2CA]" : "bg-[#0E131F] border-[#1E293B]"}`,
+						className: `w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 border transition-colors ${isLight ? "bg-[#EFECE6] hover:bg-[#E7E3DB] border-[#D5D2CA] text-[#1E242B]" : "bg-[#161E2E] hover:bg-[#1E293B] border-[#2D3B55] text-[#E2E8F0]"}`,
+						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(House, { className: "w-5 h-5" })
+					}), activeSection !== "transportation" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+						className: `inline-grid grid-cols-2 p-1 rounded-xl border gap-1 ${isLight ? "bg-[#EFECE6] border-[#D5D2CA]" : "bg-[#0E131F] border-[#1E293B]"}`,
 						children: [{
 							id: "hand",
 							label: t.motionStudy.tabHand
@@ -41666,20 +42739,20 @@ var MotionStudyView = ({ state, onUpdateState, onNavigate, onShowToast, section 
 							return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 								type: "button",
 								onClick: () => setSubTab(item.id),
-								className: `h-7 sm:h-8 px-2.5 sm:px-3.5 rounded-md text-[11px] sm:text-xs font-bold flex items-center justify-center whitespace-nowrap transition-colors ${isActive ? isLight ? "bg-[#2C353F] text-[#F6F5F0] shadow-xs" : "bg-[#1E293B] text-[#F8FAFC] shadow-xs" : isLight ? "text-[#666E76] hover:text-[#1E242B]" : "text-[#94A3B8] hover:text-[#E2E8F0]"}`,
+								className: `h-8 sm:h-9 px-3 sm:px-4 rounded-lg text-[12.5px] sm:text-[13.5px] font-semibold flex items-center justify-center whitespace-nowrap transition-colors ${isActive ? isLight ? "bg-[#2C353F] text-[#F6F5F0] shadow-xs" : "bg-[#1E293B] text-[#F8FAFC] shadow-xs" : isLight ? "text-[#666E76] hover:text-[#1E242B]" : "text-[#94A3B8] hover:text-[#E2E8F0]"}`,
 								children: item.label
 							}, item.id);
 						})
 					})]
 				}), activeSection === "transportation" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "flex items-center gap-1 sm:gap-1.5 shrink-0",
+					className: "flex items-center gap-1.5 sm:gap-2 shrink-0",
 					children: [
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 							type: "button",
 							onClick: openCalibrationModal,
 							disabled: walkRunning,
-							className: `h-8 sm:h-9 px-2 sm:px-2.5 rounded-lg text-[10px] sm:text-[11px] font-bold flex items-center justify-center gap-1 border transition-colors disabled:opacity-50 whitespace-nowrap ${isLight ? "bg-[#EFECE6] hover:bg-[#E7E3DB] text-[#1E242B] border-[#D5D2CA]" : "bg-[#161E2E] hover:bg-[#1E293B] text-[#E2E8F0] border-[#2D3B55]"}`,
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Gauge, { className: "w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#C27803] shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.motionStudy.btnCalibrate })]
+							className: `h-10 sm:h-11 px-2.5 sm:px-3.5 rounded-xl text-[12px] sm:text-[13.5px] leading-[1.12] font-semibold flex items-center justify-center gap-1.5 border transition-colors disabled:opacity-50 whitespace-nowrap ${isLight ? "bg-[#EFECE6] hover:bg-[#E7E3DB] text-[#1E242B] border-[#D5D2CA]" : "bg-[#161E2E] hover:bg-[#1E293B] text-[#E2E8F0] border-[#2D3B55]"}`,
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Gauge, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#C27803] shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.motionStudy.btnCalibrate })]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 							type: "button",
@@ -41687,16 +42760,16 @@ var MotionStudyView = ({ state, onUpdateState, onNavigate, onShowToast, section 
 							disabled: undoStack.length === 0 || walkRunning,
 							title: t.motionStudy.undoTitle,
 							"aria-label": t.motionStudy.undoTitle,
-							className: `h-8 sm:h-9 px-2 sm:px-2.5 rounded-lg text-[10px] sm:text-[11px] font-bold flex items-center justify-center gap-1 border transition-colors disabled:opacity-35 whitespace-nowrap ${isLight ? "bg-[#EFECE6] hover:bg-[#E7E3DB] border-[#D5D2CA] text-[#1E242B]" : "bg-[#161E2E] hover:bg-[#1E293B] border-[#2D3B55] text-[#E2E8F0]"}`,
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Undo2, { className: "w-3 h-3 sm:w-3.5 sm:h-3.5 stroke-[2.2] shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Undo" })]
+							className: `h-10 sm:h-11 px-2.5 sm:px-3.5 rounded-xl text-[12px] sm:text-[13.5px] leading-[1.12] font-semibold flex items-center justify-center gap-1.5 border transition-colors disabled:opacity-35 whitespace-nowrap ${isLight ? "bg-[#EFECE6] hover:bg-[#E7E3DB] border-[#D5D2CA] text-[#1E242B]" : "bg-[#161E2E] hover:bg-[#1E293B] border-[#2D3B55] text-[#E2E8F0]"}`,
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Undo2, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 stroke-[2.2] shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Undo" })]
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 							type: "button",
 							onClick: resetMiniMapToStart,
 							disabled: walkRunning,
 							title: t.motionStudy.resetMapTitle,
-							className: `h-8 sm:h-9 px-2 sm:px-2.5 rounded-lg text-[10px] sm:text-[11px] font-bold flex items-center justify-center gap-1 border transition-colors disabled:opacity-50 whitespace-nowrap ${isLight ? "bg-[#EFECE6] hover:bg-[#FEE2E2]/60 text-[#B83A3A] border-[#D5D2CA] hover:border-[#B83A3A]/40" : "bg-[#161E2E] hover:bg-[#4C1722]/60 text-[#FB7185] border-[#2D3B55] hover:border-[#F43F5E]/40"}`,
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RotateCcw, { className: "w-3 h-3 sm:w-3.5 sm:h-3.5 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.motionStudy.btnResetMap })]
+							className: `h-10 sm:h-11 px-2.5 sm:px-3.5 rounded-xl text-[12px] sm:text-[13.5px] leading-[1.12] font-semibold flex items-center justify-center gap-1.5 border transition-colors disabled:opacity-50 whitespace-nowrap ${isLight ? "bg-[#EFECE6] hover:bg-[#FEE2E2]/60 text-[#B83A3A] border-[#D5D2CA] hover:border-[#B83A3A]/40" : "bg-[#161E2E] hover:bg-[#4C1722]/60 text-[#FB7185] border-[#2D3B55] hover:border-[#F43F5E]/40"}`,
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RotateCcw, { className: "w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.motionStudy.btnResetMap })]
 						})
 					]
 				})]
@@ -43999,63 +45072,85 @@ var ShopView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 	}, 0);
 	const selectedLoc = selectedProduct ? t.shop.products[selectedProduct.id] : null;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		className: "pt-2.5 pb-4 space-y-3",
+		className: "pt-3 pb-4 space-y-3",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "bg-gradient-to-r from-[#EE4D2D] to-[#F56A3F] -mx-4 sm:-mx-6 -mt-2.5 px-4 sm:px-6 pt-3 pb-3.5 text-white shadow-sm",
-				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "flex items-center gap-2",
-					children: [
-						/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+				className: "flex items-center justify-between gap-2 max-w-3xl mx-auto",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+						type: "button",
+						onClick: () => onNavigate("home"),
+						className: "flex items-center gap-1.5 text-xs font-semibold text-[#2C353F] bg-[#EFECE6] border border-[#D5D2CA] px-3 py-2 min-h-[40px] rounded-xl active:scale-95 transition-transform shrink-0",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "←" }),
+							" ",
+							t.common.home
+						]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex items-center p-1 rounded-xl bg-[#EFECE6] border border-[#D5D2CA]",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 							type: "button",
-							onClick: () => onNavigate("home"),
-							"aria-label": t.common.home,
-							className: "min-w-[38px] min-h-[38px] flex items-center justify-center rounded-lg bg-white/15 hover:bg-white/25 text-white shrink-0",
-							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronLeft, { className: "w-4 h-4" })
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-							className: "flex-1 bg-[#FAF9F5] rounded-lg px-2.5 py-2 flex items-center gap-1.5 text-[#1E242B]",
-							children: [
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "w-3.5 h-3.5 text-[#EE4D2D] shrink-0" }),
-								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
-									type: "text",
-									value: state.shopState.searchQuery,
-									onChange: (e) => onUpdateState((prev) => ({
-										...prev,
-										shopState: {
-											...prev.shopState,
-											searchQuery: e.target.value
-										}
-									})),
-									placeholder: t.shop.searchPlaceholder,
-									className: "w-full bg-transparent text-[11.5px] font-medium text-[#1E242B] placeholder-[#8A929A] focus:outline-none"
-								}),
-								q && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-									type: "button",
-									onClick: () => onUpdateState((prev) => ({
-										...prev,
-										shopState: {
-											...prev.shopState,
-											searchQuery: ""
-										}
-									})),
-									"aria-label": t.shop.clearSearch,
-									className: "text-[#8A929A]",
-									children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(X, { className: "w-3.5 h-3.5" })
-								})
-							]
-						}),
-						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							onClick: () => onNavigate("donate"),
+							className: "px-3 py-1.5 rounded-lg text-xs font-semibold text-[#5A626A] hover:text-[#1E242B] transition-colors",
+							children: t.home.donateTitle
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 							type: "button",
-							onClick: () => setCartOpen(true),
-							"aria-label": t.shop.openCart,
-							className: "relative min-w-[38px] min-h-[38px] flex items-center justify-center rounded-lg bg-white/15 hover:bg-white/25 text-white shrink-0",
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ShoppingCart, { className: "w-5 h-5" }), totalCartQty > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-								className: "absolute -top-1 -right-1 bg-white text-[#EE4D2D] text-[9.5px] font-extrabold font-mono-tabular px-1.5 rounded-full shadow",
+							className: "px-3 py-1.5 rounded-lg text-xs font-bold bg-[#EE4D2D] text-white shadow-xs flex items-center gap-1.5",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.home.shopTitle }), totalCartQty > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: "px-1.5 py-0.2 rounded-full bg-white text-[#EE4D2D] text-[9.5px] font-extrabold tabular-nums",
 								children: totalCartQty
 							})]
-						})
-					]
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "w-[70px] hidden sm:block shrink-0" })
+				]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "bg-gradient-to-r from-[#EE4D2D] to-[#F56A3F] -mx-4 sm:-mx-6 px-4 sm:px-6 pt-3 pb-3.5 text-white shadow-sm",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "flex items-center gap-2",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex-1 bg-[#FAF9F5] rounded-lg px-2.5 py-2 flex items-center gap-1.5 text-[#1E242B]",
+						children: [
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Search, { className: "w-3.5 h-3.5 text-[#EE4D2D] shrink-0" }),
+							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+								type: "text",
+								value: state.shopState.searchQuery,
+								onChange: (e) => onUpdateState((prev) => ({
+									...prev,
+									shopState: {
+										...prev.shopState,
+										searchQuery: e.target.value
+									}
+								})),
+								placeholder: t.shop.searchPlaceholder,
+								className: "w-full bg-transparent text-[11.5px] font-medium text-[#1E242B] placeholder-[#8A929A] focus:outline-none"
+							}),
+							q && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+								type: "button",
+								onClick: () => onUpdateState((prev) => ({
+									...prev,
+									shopState: {
+										...prev.shopState,
+										searchQuery: ""
+									}
+								})),
+								"aria-label": t.shop.clearSearch,
+								className: "text-[#8A929A]",
+								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(X, { className: "w-3.5 h-3.5" })
+							})
+						]
+					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+						type: "button",
+						onClick: () => setCartOpen(true),
+						"aria-label": t.shop.openCart,
+						className: "relative min-w-[38px] min-h-[38px] flex items-center justify-center rounded-lg bg-white/15 hover:bg-white/25 text-white shrink-0",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ShoppingCart, { className: "w-5 h-5" }), totalCartQty > 0 && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "absolute -top-1 -right-1 bg-white text-[#EE4D2D] text-[9.5px] font-extrabold font-mono-tabular px-1.5 rounded-full shadow",
+							children: totalCartQty
+						})]
+					})]
 				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "mt-2.5 bg-white/15 rounded-xl px-3 py-2 flex items-center justify-between gap-2 border border-white/20",
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -44378,214 +45473,7 @@ var ShopView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 		]
 	});
 };
-// src/components/SplashScreen.tsx
-var SplashScreen = ({ onComplete }) => {
-	const [hiding, setHiding] = (0, import_react.useState)(false);
-	(0, import_react.useEffect)(() => {
-		let hideTimer;
-		const timer = window.setTimeout(() => {
-			setHiding(true);
-			hideTimer = window.setTimeout(onComplete, 400);
-		}, 2600);
-		return () => {
-			window.clearTimeout(timer);
-			if (hideTimer !== void 0) window.clearTimeout(hideTimer);
-		};
-	}, [onComplete]);
-	const handleDismiss = () => {
-		if (hiding) return;
-		setHiding(true);
-		window.setTimeout(onComplete, 250);
-	};
-	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-		onClick: handleDismiss,
-		role: "dialog",
-		"aria-label": "Splash Screen Time & Motion Study by Haryan App",
-		className: `fixed inset-0 z-80 flex flex-col justify-between items-center px-6 py-5 sm:py-8 text-center cursor-pointer overflow-y-auto transition-all duration-400 ${hiding ? "opacity-0 invisible pointer-events-none" : "opacity-100 visible"}`,
-		style: {
-			background: "radial-gradient(circle at 50% 44%, #1A1D21 0%, #101215 58%, #08090B 100%)",
-			color: "#FFFFFF"
-		},
-		children: [
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "w-full h-2 shrink-0" }),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "relative flex flex-col items-center justify-center my-auto py-2 splash-logo-anim",
-				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "relative flex items-center justify-center mb-3 sm:mb-5",
-						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-							className: "macbook-halo absolute w-[min(62vw,46dvh,18rem)] h-[min(62vw,46dvh,18rem)] rounded-full pointer-events-none",
-							style: {
-								background: "radial-gradient(circle, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.08) 42%, rgba(255, 255, 255, 0) 70%)",
-								filter: "blur(26px)"
-							},
-							"aria-hidden": "true"
-						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-							className: "macbook-logo-lit relative z-10 w-[min(52vw,38dvh,15rem)] h-[min(52vw,38dvh,15rem)] flex items-center justify-center",
-							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
-								viewBox: "0 0 300 300",
-								className: "w-full h-full select-none",
-								shapeRendering: "geometricPrecision",
-								role: "img",
-								"aria-label": "Logo Time & Motion Study by Haryan App",
-								children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", {
-									fill: "#FFFFFF",
-									children: [
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-											x: "128",
-											y: "30",
-											width: "44",
-											height: "18",
-											rx: "4.5"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-											x: "139.5",
-											y: "47",
-											width: "21",
-											height: "19"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", {
-											transform: "translate(150 165) rotate(45)",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-												x: "-7.5",
-												y: "-115",
-												width: "15",
-												height: "16"
-											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-												x: "-15",
-												y: "-127",
-												width: "30",
-												height: "13.5",
-												rx: "3"
-											})]
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M 171 266.347 A 103.5 103.5 0 1 0 129 266.347 L 129 132.5 L 108 132.5 L 108 244.033 A 89.5 89.5 0 1 1 192 244.033 L 192 134 L 171 155 Z" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-											x: "128",
-											y: "186.5",
-											width: "44",
-											height: "18"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
-											cx: "150",
-											cy: "165",
-											r: "10"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M 146.2 165 L 147.4 97.5 A 2.6 2.6 0 0 1 152.6 97.5 L 153.8 165 Z" }),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
-											transform: "translate(150 165) rotate(45)",
-											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M -3.8 0 L -2.6 -67.5 A 2.6 2.6 0 0 1 2.6 -67.5 L 3.8 0 Z" })
-										})
-									]
-								})
-							})
-						})]
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
-						className: "macbook-text-lit relative z-10 text-[clamp(1.05rem,2.8vw,1.45rem)] font-bold tracking-wide text-white px-2",
-						children: "Time & Motion Study"
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-						className: "relative z-10 text-xs sm:text-sm font-medium tracking-wider text-[#B8B4AC] mt-1",
-						children: "by Haryan App"
-					})
-				]
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: "w-full max-w-md pt-2 shrink-0",
-				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-					className: "text-[11px] sm:text-xs italic text-[#D6D3CD]/90 leading-relaxed",
-					children: "“What is made with your whole heart will be received with an open heart”"
-				})
-			})
-		]
-	});
-};
 // src/components/LineLayoutTemplate.tsx
-var LINE_TEMPLATE_DEFS = [
-	{
-		id: "zigzag",
-		name: "ZIG-ZAG"
-	},
-	{
-		id: "ushape",
-		name: "U SHAPE"
-	},
-	{
-		id: "double",
-		name: "DOUBLE LINE"
-	},
-	{
-		id: "single",
-		name: "SINGLE LINE"
-	},
-	{
-		id: "combine",
-		name: "COMBINE LINE"
-	}
-];
-function buildTemplateFlow(templateId, rawRows = 9) {
-	const rows = Math.max(4, Math.min(60, Math.round(rawRows || 9)));
-	const leftSteps = new Array(rows).fill(0);
-	const rightSteps = templateId === "single" ? [] : new Array(rows).fill(0);
-	const startPositions = /* @__PURE__ */ new Set();
-	const endPositions = /* @__PURE__ */ new Set();
-	if (templateId === "single") {
-		for (let r = 0; r < rows; r++) leftSteps[r] = rows - 1 - r;
-		startPositions.add(`center-${rows - 1}`);
-		endPositions.add("center-0");
-		return {
-			isSingle: true,
-			rows,
-			leftSteps,
-			rightSteps,
-			totalSlots: rows,
-			startPositions,
-			endPositions
-		};
-	}
-	if (templateId === "zigzag") {
-		for (let r = 0; r < rows; r++) {
-			leftSteps[r] = rows - 1 - r;
-			rightSteps[r] = rows + (rows - 1 - r);
-		}
-		startPositions.add(`left-${rows - 1}`);
-		endPositions.add("right-0");
-	} else if (templateId === "ushape") {
-		for (let r = 0; r < rows; r++) {
-			leftSteps[r] = r;
-			rightSteps[r] = rows + (rows - 1 - r);
-		}
-		startPositions.add("left-0");
-		endPositions.add("right-0");
-	} else if (templateId === "double") {
-		for (let r = 0; r < rows; r++) {
-			leftSteps[r] = rows - 1 - r;
-			rightSteps[r] = rows + (rows - 1 - r);
-		}
-		startPositions.add(`left-${rows - 1}`);
-		endPositions.add("right-0");
-	} else {
-		const splitIdx = Math.floor(rows / 2);
-		let step = 0;
-		for (let r = 0; r < splitIdx; r++) leftSteps[r] = step++;
-		for (let r = rows - 1; r >= splitIdx; r--) leftSteps[r] = step++;
-		for (let r = rows - 1; r >= 0; r--) rightSteps[r] = step++;
-		startPositions.add("left-0");
-		startPositions.add(`left-${rows - 1}`);
-		startPositions.add(`right-${rows - 1}`);
-		endPositions.add("right-0");
-	}
-	return {
-		isSingle: false,
-		rows,
-		leftSteps,
-		rightSteps,
-		totalSlots: rows * 2,
-		startPositions,
-		endPositions
-	};
-}
 var LineTemplateThumbnail = ({ templateId, isLight }) => {
 	const strokeGrid = isLight ? "#94A3B8" : "#334155";
 	const strokeOuter = isLight ? "#475569" : "#64748B";
@@ -44608,50 +45496,41 @@ var LineTemplateThumbnail = ({ templateId, isLight }) => {
 		fill: "none",
 		children: [
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
-				x: "37",
+				x: "26",
 				y: "8",
-				width: "36",
+				width: "32",
 				height: "81",
 				stroke: strokeOuter,
 				strokeWidth: "1.2"
 			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+				x1: "42",
+				y1: "8",
+				x2: "42",
+				y2: "89",
+				stroke: strokeGrid,
+				strokeWidth: "0.65",
+				strokeOpacity: "0.45"
+			}),
 			rowYs.slice(1).map((y) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-				x1: "37",
+				x1: "26",
 				y1: y,
-				x2: "73",
+				x2: "58",
 				y2: y,
 				stroke: strokeGrid,
 				strokeWidth: "0.7"
 			}, y)),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
-				x: "55",
-				y: "14.5",
-				textAnchor: "middle",
-				fill: textColor,
-				fontSize: "6",
-				fontWeight: "700",
-				children: "end"
-			}),
-			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
-				x: "55",
-				y: "86.5",
-				textAnchor: "middle",
-				fill: textColor,
-				fontSize: "6",
-				fontWeight: "700",
-				children: "start"
-			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-				x1: "55",
-				y1: "78",
-				x2: "55",
-				y2: "28",
+				x1: "74",
+				y1: "88",
+				x2: "74",
+				y2: "20",
 				stroke: arrowColor,
-				strokeWidth: "2.1",
+				strokeWidth: "2.2",
 				strokeLinecap: "round"
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-				points: "55,21 51,29 59,29",
+				points: "74,13.5 70,21 78,21",
 				fill: arrowColor
 			})
 		]
@@ -44664,110 +45543,82 @@ var LineTemplateThumbnail = ({ templateId, isLight }) => {
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
 				x: "10",
 				y: "8",
-				width: "90",
+				width: "30",
 				height: "81",
 				stroke: strokeOuter,
 				strokeWidth: "1.2"
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-				x1: "40",
+				x1: "25",
 				y1: "8",
-				x2: "40",
+				x2: "25",
 				y2: "89",
+				stroke: strokeGrid,
+				strokeWidth: "0.6",
+				strokeOpacity: "0.45"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+				x: "70",
+				y: "8",
+				width: "30",
+				height: "81",
 				stroke: strokeOuter,
-				strokeWidth: "1.1"
+				strokeWidth: "1.2"
 			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-				x1: "70",
+				x1: "85",
 				y1: "8",
-				x2: "70",
+				x2: "85",
 				y2: "89",
-				stroke: strokeOuter,
-				strokeWidth: "1.1"
+				stroke: strokeGrid,
+				strokeWidth: "0.6",
+				strokeOpacity: "0.45"
 			}),
-			rowYs.slice(1).map((y) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", { children: [
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "10",
-					y1: y,
-					x2: "40",
-					y2: y,
-					stroke: strokeGrid,
-					strokeWidth: "0.7"
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "40",
-					y1: y,
-					x2: "70",
-					y2: y,
-					stroke: strokeGrid,
-					strokeWidth: "0.45",
-					strokeOpacity: "0.45"
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "70",
-					y1: y,
-					x2: "100",
-					y2: y,
-					stroke: strokeGrid,
-					strokeWidth: "0.7"
-				})
-			] }, y)),
+			rowYs.slice(1).map((y) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+				x1: "10",
+				y1: y,
+				x2: "40",
+				y2: y,
+				stroke: strokeGrid,
+				strokeWidth: "0.7"
+			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+				x1: "70",
+				y1: y,
+				x2: "100",
+				y2: y,
+				stroke: strokeGrid,
+				strokeWidth: "0.7"
+			})] }, y)),
 			templateId === "zigzag" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
 					x: "25",
 					y: "86.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "start"
+					children: "START"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
 					x: "85",
 					y: "14.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "end"
+					children: "END"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "25",
-					y1: "78",
-					x2: "25",
-					y2: "28",
+					x1: "42",
+					y1: "12",
+					x2: "66",
+					y2: "80",
 					stroke: arrowColor,
-					strokeWidth: "2",
+					strokeWidth: "2.1",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "25,21.5 21.5,29 28.5,29",
-					fill: arrowColor
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "33",
-					y1: "14",
-					x2: "74",
-					y2: "78",
-					stroke: arrowColor,
-					strokeWidth: "2",
-					strokeLinecap: "round"
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "77.5,83.5 70.5,79 76.5,75",
-					fill: arrowColor
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "85",
-					y1: "78",
-					x2: "85",
-					y2: "28",
-					stroke: arrowColor,
-					strokeWidth: "2",
-					strokeLinecap: "round"
-				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "85,21.5 81.5,29 88.5,29",
+					points: "68.5,86.5 62,80.5 68.5,78",
 					fill: arrowColor
 				})
 			] }),
@@ -44777,56 +45628,56 @@ var LineTemplateThumbnail = ({ templateId, isLight }) => {
 					y: "14.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "start"
+					children: "START"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
 					x: "85",
 					y: "14.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "end"
+					children: "END"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "25",
-					y1: "21",
-					x2: "25",
+					x1: "47",
+					y1: "14",
+					x2: "47",
 					y2: "73",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "25,79.5 21.5,72 28.5,72",
+					points: "47,79.5 43.5,72 50.5,72",
 					fill: arrowColor
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "42",
+					x1: "44",
 					y1: "84.5",
-					x2: "62.5",
+					x2: "61.5",
 					y2: "84.5",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "68.5,84.5 61.5,81 61.5,88",
+					points: "67.5,84.5 60.5,81 60.5,88",
 					fill: arrowColor
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "85",
-					y1: "78",
-					x2: "85",
-					y2: "28",
+					x1: "63",
+					y1: "79",
+					x2: "63",
+					y2: "21",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "85,21.5 81.5,29 88.5,29",
+					points: "63,14.5 59.5,22 66.5,22",
 					fill: arrowColor
 				})
 			] }),
@@ -44836,56 +45687,65 @@ var LineTemplateThumbnail = ({ templateId, isLight }) => {
 					y: "86.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "start"
+					children: "START"
+				}),
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
+					x: "85",
+					y: "86.5",
+					textAnchor: "middle",
+					fill: textColor,
+					fontSize: "5.8",
+					fontWeight: "700",
+					children: "START"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
 					x: "85",
 					y: "14.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "end"
+					children: "END"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "25",
-					y1: "78",
-					x2: "25",
-					y2: "28",
+					x1: "47",
+					y1: "87",
+					x2: "47",
+					y2: "26",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "25,21.5 21.5,29 28.5,29",
+					points: "47,19.5 43.5,27 50.5,27",
 					fill: arrowColor
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "42",
+					x1: "45",
 					y1: "12.5",
-					x2: "62.5",
+					x2: "61.5",
 					y2: "12.5",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "68.5,12.5 61.5,9 61.5,16",
+					points: "67.5,12.5 60.5,9 60.5,16",
 					fill: arrowColor
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "85",
-					y1: "78",
-					x2: "85",
-					y2: "28",
+					x1: "63",
+					y1: "87",
+					x2: "63",
+					y2: "26",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "85,21.5 81.5,29 88.5,29",
+					points: "63,19.5 59.5,27 66.5,27",
 					fill: arrowColor
 				})
 			] }),
@@ -44895,98 +45755,111 @@ var LineTemplateThumbnail = ({ templateId, isLight }) => {
 					y: "14.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "start"
+					children: "START"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
 					x: "25",
 					y: "86.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "start"
+					children: "START"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
 					x: "85",
 					y: "86.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "start"
+					children: "START"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("text", {
 					x: "85",
 					y: "14.5",
 					textAnchor: "middle",
 					fill: textColor,
-					fontSize: "6",
+					fontSize: "5.8",
 					fontWeight: "700",
-					children: "end"
+					children: "END"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "25",
-					y1: "20",
-					x2: "25",
-					y2: "40",
+					x1: "47",
+					y1: "12",
+					x2: "47",
+					y2: "39",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "25,45.5 21.5,39 28.5,39",
+					points: "47,44.5 43.5,38 50.5,38",
 					fill: arrowColor
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "25",
-					y1: "79",
-					x2: "25",
+					x1: "47",
+					y1: "87",
+					x2: "47",
 					y2: "57",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "25,51.5 21.5,58 28.5,58",
+					points: "47,51.5 43.5,58 50.5,58",
 					fill: arrowColor
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "41.5",
+					x1: "45",
 					y1: "48.5",
-					x2: "62.5",
+					x2: "61.5",
 					y2: "48.5",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "68.5,48.5 61.5,45 61.5,52",
+					points: "67.5,48.5 60.5,45 60.5,52",
 					fill: arrowColor
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-					x1: "85",
-					y1: "78",
-					x2: "85",
-					y2: "28",
+					x1: "63",
+					y1: "87",
+					x2: "63",
+					y2: "26",
 					stroke: arrowColor,
 					strokeWidth: "2",
 					strokeLinecap: "round"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("polygon", {
-					points: "85,21.5 81.5,29 88.5,29",
+					points: "63,19.5 59.5,27 66.5,27",
 					fill: arrowColor
 				})
 			] })
 		]
 	});
 };
-var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Ids, swRunning, swPaused, swElapsedMs, isLight, pcsPerHourShort, extraCyclesLabel, onEditCycle }) => {
+var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Ids, swRunning, swPaused, swElapsedMs, isLight, pcsPerHourShort, extraCyclesLabel, swapSourceIndex, swapSourceTag, onLongPressCycle, onSwapSelectCycle, onEditCycle }) => {
 	const colsPerRow = templateId === "single" ? 1 : 2;
 	const flow = buildTemplateFlow(templateId, Math.max(rows, Math.ceil(cycles.length / colsPerRow)));
 	const activeStepIndex = cycles.length;
 	const activeCellRef = (0, import_react.useRef)(null);
+	const holdTimerRef = (0, import_react.useRef)(null);
+	const holdStartRef = (0, import_react.useRef)(null);
+	const holdFiredRef = (0, import_react.useRef)(false);
+	const clearHoldTimer = () => {
+		if (holdTimerRef.current !== null) {
+			window.clearTimeout(holdTimerRef.current);
+			holdTimerRef.current = null;
+		}
+		holdStartRef.current = null;
+	};
+	(0, import_react.useEffect)(() => {
+		return () => clearHoldTimer();
+	}, []);
 	(0, import_react.useEffect)(() => {
 		if (activeCellRef.current) activeCellRef.current.scrollIntoView({
 			behavior: "smooth",
@@ -44999,7 +45872,6 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 		templateId
 	]);
 	const arrowColor = isLight ? "rgba(37, 99, 235, 0.85)" : "rgba(56, 189, 248, 0.88)";
-	const aisleLine = isLight ? "#CBD5E1" : "#1E293B";
 	const renderTriangleHead = (leftPct, topPct, angleDeg) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
 		viewBox: "0 0 12 12",
 		"aria-hidden": "true",
@@ -45052,14 +45924,50 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 			}
 		} else if (isActiveTarget) cellTone = swRunning ? isLight ? "bg-[#FEF3C7] border-[#F59E0B] ring-2 ring-[#F59E0B]/35 text-[#78350F]" : "bg-[#291E09] border-[#FBBF24] ring-2 ring-[#FBBF24]/30 text-[#FEF3C7]" : isLight ? "bg-[#E0F2FE] border-[#0284C7] ring-1 ring-[#0284C7]/35 text-[#0C4A6E]" : "bg-[#0C2236] border-[#38BDF8] ring-1 ring-[#38BDF8]/30 text-[#E0F2FE]";
 		else if (isNextIdle) cellTone = isLight ? "bg-[#FAF9F5] border-[#94A3B8] border-dashed text-[#475569]" : "bg-[#0B1220] border-[#475569] border-dashed text-[#94A3B8]";
+		const isSwapMode = swapSourceIndex !== null && swapSourceIndex !== void 0;
+		const isSwapSource = isSwapMode && stepIndex === swapSourceIndex;
 		return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 			ref: stepIndex === activeStepIndex ? activeCellRef : void 0,
 			type: "button",
+			onPointerDown: (e) => {
+				if (!cycle) return;
+				holdFiredRef.current = false;
+				holdStartRef.current = {
+					x: e.clientX,
+					y: e.clientY
+				};
+				clearHoldTimer();
+				holdTimerRef.current = window.setTimeout(() => {
+					holdFiredRef.current = true;
+					holdTimerRef.current = null;
+					if (typeof navigator !== "undefined" && typeof navigator.vibrate === "function") try {
+						navigator.vibrate(25);
+					} catch {}
+					onLongPressCycle?.(cycle, stepIndex);
+				}, 420);
+			},
+			onPointerMove: (e) => {
+				if (!holdStartRef.current || holdTimerRef.current === null) return;
+				const dx = e.clientX - holdStartRef.current.x;
+				const dy = e.clientY - holdStartRef.current.y;
+				if (Math.hypot(dx, dy) > 8) clearHoldTimer();
+			},
+			onPointerUp: () => clearHoldTimer(),
+			onPointerCancel: () => clearHoldTimer(),
+			onContextMenu: (e) => {
+				if (cycle) e.preventDefault();
+			},
 			onClick: () => {
-				if (cycle) onEditCycle(cycle, stepIndex);
+				if (!cycle) return;
+				if (holdFiredRef.current) {
+					holdFiredRef.current = false;
+					return;
+				}
+				if (isSwapMode) onSwapSelectCycle?.(stepIndex);
+				else onEditCycle(cycle, stepIndex);
 			},
 			disabled: !cycle,
-			className: `relative w-full flex-1 min-h-[52px] sm:min-h-[56px] px-2 py-1.5 rounded-lg border text-left leading-tight transition-all flex flex-col justify-center gap-0.5 ${cellTone} ${cycle ? "cursor-pointer hover:brightness-95 active:scale-[0.98]" : "cursor-default"}`,
+			className: `relative w-full flex-1 min-h-[52px] sm:min-h-[56px] px-2 py-1.5 rounded-lg border text-left leading-tight transition-all flex flex-col justify-center gap-0.5 select-none [-webkit-touch-callout:none] ${cellTone} ${isSwapSource ? "ring-2 ring-[#4F46E5] border-[#4F46E5] shadow-md" : isSwapMode && stepIndex !== swapSourceIndex && Boolean(cycle) ? "ring-2 ring-[#38BDF8]/65 border-[#38BDF8] border-dashed" : ""} ${cycle ? "cursor-pointer hover:brightness-95 active:scale-[0.98]" : "cursor-default"}`,
 			children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 					className: "flex items-center justify-between gap-2.5 w-full leading-none",
@@ -45069,6 +45977,10 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
 								className: "text-[8.5px] sm:text-[9px] font-extrabold font-mono-tabular opacity-75 shrink-0",
 								children: ["#", stepIndex + 1]
+							}),
+							isSwapSource && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: "px-1 py-px rounded bg-[#4F46E5] text-white text-[6.5px] font-extrabold tracking-wide shrink-0",
+								children: swapSourceTag || "TUKAR"
 							}),
 							isStart && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 								className: "px-1 py-px rounded bg-[#10B981]/20 text-[#10B981] text-[6.5px] font-extrabold tracking-wide shrink-0",
@@ -45124,41 +46036,39 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 		}, `${col}-${rowIdx}`);
 	};
 	const extraCount = Math.max(0, cycles.length - flow.totalSlots);
+	const topY = 50 / flow.rows;
+	const botY = 100 - 50 / flow.rows;
+	const splitPct = Math.floor(flow.rows / 2) / flow.rows * 100;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 		className: "flex-1 flex flex-col min-h-full min-w-full w-max gap-1.5",
 		children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 			className: "relative flex-1 flex flex-col min-h-0",
 			children: flow.isSingle ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "w-max min-w-[min(100%,260px)] sm:min-w-[280px] mx-auto relative flex-1 flex flex-col justify-between gap-1.5 py-0.5",
-				children: [
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
+				className: "w-max min-w-[min(100%,280px)] sm:min-w-[320px] mx-auto flex-1 grid grid-cols-[minmax(220px,1fr)_28px] sm:grid-cols-[minmax(260px,1fr)_34px] gap-1 items-stretch",
+				children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					className: "flex flex-col justify-between gap-1.5",
+					children: flow.leftSteps.map((stepIdx, rowIdx) => renderCell("center", rowIdx, stepIdx))
+				}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					className: "relative flex items-center justify-center",
+					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
 						viewBox: "0 0 100 100",
 						preserveAspectRatio: "none",
-						className: "absolute inset-0 w-full h-full pointer-events-none opacity-45",
+						className: "w-full h-full",
 						"aria-hidden": "true",
 						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 							x1: "50",
-							y1: "95",
+							y1: Math.min(97, botY + 2),
 							x2: "50",
-							y2: "5",
+							y2: topY + 3,
 							stroke: arrowColor,
-							strokeWidth: "3",
+							strokeWidth: "2.8",
 							vectorEffect: "non-scaling-stroke",
-							strokeDasharray: "5 4",
 							strokeLinecap: "round"
 						})
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-						className: "opacity-65 pointer-events-none",
-						children: renderTriangleHead(50, 3.5, 0)
-					}),
-					flow.leftSteps.map((stepIdx, rowIdx) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-						className: "relative z-10 flex-1 flex flex-col",
-						children: renderCell("center", rowIdx, stepIdx)
-					}, rowIdx))
-				]
+					}), renderTriangleHead(50, topY + 1, 0)]
+				})]
 			}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: "w-max min-w-full mx-auto flex-1 grid grid-cols-[minmax(160px,1fr)_28px_minmax(160px,1fr)] sm:grid-cols-[minmax(200px,1fr)_38px_minmax(200px,1fr)] gap-0.5 items-stretch",
+				className: "w-max min-w-full mx-auto flex-1 grid grid-cols-[minmax(160px,1fr)_32px_minmax(160px,1fr)] sm:grid-cols-[minmax(200px,1fr)_42px_minmax(200px,1fr)] gap-0.5 items-stretch",
 				children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 						className: "flex flex-col justify-between gap-1.5",
@@ -45173,64 +46083,32 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 								className: "w-full h-full",
 								"aria-hidden": "true",
 								children: [
-									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-										x1: "50",
-										y1: "3",
-										x2: "50",
-										y2: "97",
-										stroke: aisleLine,
-										strokeWidth: "1",
+									templateId === "zigzag" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
+										x1: "15",
+										y1: topY,
+										x2: "82",
+										y2: botY - 1.5,
+										stroke: arrowColor,
+										strokeWidth: "2.8",
 										vectorEffect: "non-scaling-stroke",
-										strokeDasharray: "3 3"
+										strokeLinecap: "round"
 									}),
-									templateId === "zigzag" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "20",
-											y1: "92",
-											x2: "20",
-											y2: "10.5",
-											stroke: arrowColor,
-											strokeWidth: "2.8",
-											vectorEffect: "non-scaling-stroke",
-											strokeLinecap: "round"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "25",
-											y1: "10",
-											x2: "72",
-											y2: "89.5",
-											stroke: arrowColor,
-											strokeWidth: "2.8",
-											vectorEffect: "non-scaling-stroke",
-											strokeLinecap: "round"
-										}),
-										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "82",
-											y1: "92",
-											x2: "82",
-											y2: "10.5",
-											stroke: arrowColor,
-											strokeWidth: "2.8",
-											vectorEffect: "non-scaling-stroke",
-											strokeLinecap: "round"
-										})
-									] }),
 									templateId === "ushape" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 											x1: "20",
-											y1: "8",
+											y1: topY,
 											x2: "20",
-											y2: "89.5",
+											y2: botY - 5.5,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
 											strokeLinecap: "round"
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "24",
-											y1: "94.5",
-											x2: "75",
-											y2: "94.5",
+											x1: "22",
+											y1: botY,
+											x2: "74",
+											y2: botY,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
@@ -45238,9 +46116,9 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 											x1: "80",
-											y1: "90",
+											y1: botY - 1,
 											x2: "80",
-											y2: "9.5",
+											y2: topY + 3,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
@@ -45250,9 +46128,9 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 									templateId === "double" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 											x1: "20",
-											y1: "92",
+											y1: Math.min(97, botY + 2),
 											x2: "20",
-											y2: "10.5",
+											y2: topY + 5.5,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
@@ -45260,9 +46138,9 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 											x1: "24",
-											y1: "5.5",
-											x2: "75",
-											y2: "5.5",
+											y1: topY,
+											x2: "74",
+											y2: topY,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
@@ -45270,9 +46148,9 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 											x1: "80",
-											y1: "92",
+											y1: Math.min(97, botY + 2),
 											x2: "80",
-											y2: "10.5",
+											y2: topY + 5.5,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
@@ -45282,9 +46160,9 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 									templateId === "combine" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 											x1: "20",
-											y1: "8",
+											y1: topY,
 											x2: "20",
-											y2: "43.5",
+											y2: splitPct - 5.5,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
@@ -45292,9 +46170,9 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 											x1: "20",
-											y1: "92",
+											y1: Math.min(97, botY + 2),
 											x2: "20",
-											y2: "56.5",
+											y2: splitPct + 5.5,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
@@ -45302,19 +46180,19 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
 											x1: "24",
-											y1: "50",
-											x2: "75",
-											y2: "50",
+											y1: splitPct,
+											x2: "74",
+											y2: splitPct,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
 											strokeLinecap: "round"
 										}),
 										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("line", {
-											x1: "82",
-											y1: "92",
-											x2: "82",
-											y2: "10.5",
+											x1: "80",
+											y1: Math.min(97, botY + 2),
+											x2: "80",
+											y2: topY + 5.5,
 											stroke: arrowColor,
 											strokeWidth: "2.8",
 											vectorEffect: "non-scaling-stroke",
@@ -45323,26 +46201,22 @@ var LineLayoutGrid = ({ templateId, rows, cycles, taktTime, avgSec, unit, top3Id
 									] })
 								]
 							}),
-							templateId === "zigzag" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
-								renderTriangleHead(20, 9.5, 0),
-								renderTriangleHead(72.5, 90, 155),
-								renderTriangleHead(82, 9.5, 0)
-							] }),
+							templateId === "zigzag" && renderTriangleHead(84, botY, 152),
 							templateId === "ushape" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
-								renderTriangleHead(20, 90.5, 180),
-								renderTriangleHead(76, 94.5, 90),
-								renderTriangleHead(80, 9, 0)
+								renderTriangleHead(20, botY - 3.5, 180),
+								renderTriangleHead(77, botY, 90),
+								renderTriangleHead(80, topY + 1, 0)
 							] }),
 							templateId === "double" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
-								renderTriangleHead(20, 9.5, 0),
-								renderTriangleHead(76, 5.5, 90),
-								renderTriangleHead(80, 9.5, 0)
+								renderTriangleHead(20, topY + 3.5, 0),
+								renderTriangleHead(77, topY, 90),
+								renderTriangleHead(80, topY + 3.5, 0)
 							] }),
 							templateId === "combine" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [
-								renderTriangleHead(20, 44.5, 180),
-								renderTriangleHead(20, 55.5, 0),
-								renderTriangleHead(76, 50, 90),
-								renderTriangleHead(82, 9.5, 0)
+								renderTriangleHead(20, splitPct - 3.5, 180),
+								renderTriangleHead(20, splitPct + 3.5, 0),
+								renderTriangleHead(77, splitPct, 90),
+								renderTriangleHead(80, topY + 3.5, 0)
 							] })
 						]
 					}),
@@ -45366,6 +46240,9 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 	const [swElapsedMs, setSwElapsedMs] = (0, import_react.useState)(0);
 	const [menuOpen, setMenuOpen] = (0, import_react.useState)(false);
 	const [layoutMetricsOpen, setLayoutMetricsOpen] = (0, import_react.useState)(false);
+	const [analisisMetricsOpen, setAnalisisMetricsOpen] = (0, import_react.useState)(true);
+	const [cellMenuTarget, setCellMenuTarget] = (0, import_react.useState)(null);
+	const [swapSourceIndex, setSwapSourceIndex] = (0, import_react.useState)(null);
 	const [editingCycle, setEditingCycle] = (0, import_react.useState)(null);
 	const [shareModalText, setShareModalText] = (0, import_react.useState)(null);
 	const [lineDraft, setLineDraft] = (0, import_react.useState)(state.settings.workstationArea);
@@ -45593,6 +46470,8 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 		}));
 	};
 	const clearAllCycles = () => {
+		setCellMenuTarget(null);
+		setSwapSourceIndex(null);
 		onUpdateState((prev) => ({
 			...prev,
 			timeStudy: {
@@ -45622,6 +46501,10 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 		onShowToast(t.timeStudy.toastCycleUpdated);
 	};
 	const setSubTab = (subTab) => {
+		if (subTab !== "layout") {
+			setCellMenuTarget(null);
+			setSwapSourceIndex(null);
+		}
 		const leavingParam = (state.timeStudySubTab || "stopwatch") === "setting" && subTab !== "setting";
 		onUpdateState((prev) => ({
 			...prev,
@@ -45711,11 +46594,11 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 								onClick: () => onNavigate("home"),
 								"aria-label": t.common.home,
 								title: t.common.home,
-								className: `w-10 h-10 rounded-lg flex items-center justify-center shrink-0 border transition-colors ${isLight ? "bg-[#EFECE6] hover:bg-[#E7E3DB] border-[#D5D2CA] text-[#1E242B]" : "bg-[#161E2E] hover:bg-[#1E293B] border-[#2D3B55] text-[#E2E8F0]"}`,
-								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(House, { className: "w-4 h-4" })
+								className: `w-10 h-10 sm:w-11 sm:h-11 rounded-xl flex items-center justify-center shrink-0 border transition-colors ${isLight ? "bg-[#EFECE6] hover:bg-[#E7E3DB] border-[#D5D2CA] text-[#1E242B]" : "bg-[#161E2E] hover:bg-[#1E293B] border-[#2D3B55] text-[#E2E8F0]"}`,
+								children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(House, { className: "w-5 h-5" })
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: `flex-1 min-w-0 flex items-center gap-1 p-1 rounded-xl border overflow-x-auto touch-pan-x [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden ${isLight ? "bg-[#EFECE6] border-[#D5D2CA]" : "bg-[#0B0F19] border-[#1E293B]"}`,
+								className: `flex-1 min-w-0 grid grid-cols-4 gap-1 p-1 rounded-xl border ${isLight ? "bg-[#EFECE6] border-[#D5D2CA]" : "bg-[#0B0F19] border-[#1E293B]"}`,
 								children: [
 									{
 										id: "setting",
@@ -45735,14 +46618,28 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 									}
 								].map((tabItem) => {
 									const isTabActive = sub === tabItem.id;
+									const pair = {
+										parameter: ["Para", "meter"],
+										parameters: ["Para", "meters"],
+										stopwatch: ["Stop", "watch"],
+										analisis: ["Ana", "lisis"],
+										analysis: ["Ana", "lysis"],
+										layout: ["Lay", "out"]
+									}[tabItem.label.trim().toLowerCase()];
 									return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 										ref: (el) => {
 											tabBtnRefs.current[tabItem.id] = el;
 										},
 										type: "button",
 										onClick: () => setSubTab(tabItem.id),
-										className: `shrink-0 sm:flex-1 whitespace-nowrap py-1.5 px-3 sm:px-2.5 rounded-lg text-[10.5px] sm:text-[11px] font-semibold transition-colors ${isTabActive ? isLight ? "bg-[#2C353F] text-[#F6F5F0]" : "bg-[#10B981] text-[#052E16] font-bold" : isLight ? "text-[#5A626A] hover:text-[#1E242B]" : "text-[#94A3B8] hover:text-[#F8FAFC]"}`,
-										children: tabItem.label
+										className: `min-w-0 w-full flex items-center justify-center text-center py-1.5 px-1.5 rounded-lg text-[13px] sm:text-[13.5px] leading-[1.15] font-semibold transition-colors ${isTabActive ? isLight ? "bg-[#2C353F] text-[#F6F5F0]" : "bg-[#10B981] text-[#052E16] font-bold" : isLight ? "text-[#5A626A] hover:text-[#1E242B]" : "text-[#94A3B8] hover:text-[#F8FAFC]"}`,
+										children: pair ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
+											className: "flex flex-col items-center justify-center leading-[1.15]",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: tabItem.label[0] + pair[0].slice(1) }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: pair[1] })]
+										}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "block text-center leading-[1.15] break-words [overflow-wrap:anywhere]",
+											children: tabItem.label
+										})
 									}, tabItem.id);
 								})
 							}),
@@ -45754,10 +46651,10 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 									onClick: () => setMenuOpen((v) => !v),
 									"aria-label": t.timeStudy.menu,
 									title: t.timeStudy.menu,
-									className: `w-10 h-10 rounded-lg border flex items-center justify-center transition-colors shrink-0 ${menuOpen ? isLight ? "bg-[#1E242B] border-[#1E242B] text-[#F6F5F0]" : "bg-[#1E293B] border-[#38BDF8] text-white" : isLight ? "bg-[#2C353F] hover:bg-[#1E242B] border-[#2C353F] text-[#F6F5F0]" : "bg-[#131B2E] hover:bg-[#1E293B] border-[#2D3B55] text-[#E2E8F0]"}`,
-									children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Send, { className: "w-4 h-4" })
+									className: `w-10 h-10 sm:w-11 sm:h-11 rounded-xl border flex items-center justify-center transition-colors shrink-0 ${menuOpen ? isLight ? "bg-[#1E242B] border-[#1E242B] text-[#F6F5F0]" : "bg-[#1E293B] border-[#38BDF8] text-white" : isLight ? "bg-[#2C353F] hover:bg-[#1E242B] border-[#2C353F] text-[#F6F5F0]" : "bg-[#131B2E] hover:bg-[#1E293B] border-[#2D3B55] text-[#E2E8F0]"}`,
+									children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Send, { className: "w-5 h-5" })
 								}), menuOpen && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "absolute right-0 top-12 z-50 w-72 max-w-[calc(100vw-2rem)] max-h-[75dvh] overflow-y-auto rounded-2xl bg-[#161B26] border border-[#2A3346] shadow-2xl p-3.5 text-[#F8FAFC] space-y-3.5",
+									className: "absolute right-0 top-12 sm:top-13 z-50 w-72 max-w-[calc(100vw-2rem)] max-h-[75dvh] overflow-y-auto rounded-2xl bg-[#161B26] border border-[#2A3346] shadow-2xl p-3.5 text-[#F8FAFC] space-y-3.5",
 									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 										className: "text-[10.5px] font-bold tracking-wider text-[#94A3B8] mb-2",
 										children: t.timeStudy.exportSectionTitle
@@ -45859,65 +46756,9 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 								className: `pt-3 border-t ${isLight ? "border-[#D5D2CA]" : "border-[#1E293B]"} space-y-2.5`,
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "flex flex-wrap items-center justify-between gap-2",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
-										className: `block text-xs font-bold ${isLight ? "text-[#1E242B]" : "text-[#F8FAFC]"}`,
-										children: t.timeStudy.lineTemplateLabel
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-										className: `text-[11px] ${mutedText} mt-0.5`,
-										children: t.timeStudy.lineTemplateHint
-									})] }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-										className: "flex items-center gap-2",
-										children: [templateDraft && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-											className: "flex items-center gap-1.5",
-											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("span", {
-												className: `text-[10.5px] font-semibold ${mutedText}`,
-												children: [t.timeStudy.lineTemplateRowsLabel, ":"]
-											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("select", {
-												value: templateRowsDraft,
-												onChange: (e) => {
-													const nextRows = Number(e.target.value) || 9;
-													setTemplateRowsDraft(nextRows);
-													onUpdateState((prev) => ({
-														...prev,
-														settings: {
-															...prev.settings,
-															lineTemplateRows: nextRows
-														}
-													}));
-												},
-												className: `${inputSurface} border rounded-lg px-2 py-1 text-xs font-bold font-mono-tabular focus:border-[#10B981] focus:outline-none`,
-												children: [
-													4,
-													5,
-													6,
-													7,
-													8,
-													9,
-													10,
-													12
-												].map((n) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)("option", {
-													value: n,
-													children: n
-												}, n))
-											})]
-										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-											type: "button",
-											onClick: () => {
-												setTemplateDraft(null);
-												onUpdateState((prev) => ({
-													...prev,
-													settings: {
-														...prev.settings,
-														lineTemplate: null
-													}
-												}));
-											},
-											className: `px-2.5 py-1.5 rounded-lg text-[10.5px] font-bold border transition-colors ${templateDraft === null ? isLight ? "bg-[#2C353F] text-[#F6F5F0] border-[#2C353F]" : "bg-[#10B981] text-[#052E16] border-[#10B981]" : isLight ? "bg-[#FAF9F5] text-[#5A626A] border-[#D5D2CA] hover:text-[#1E242B]" : "bg-[#090D16] text-[#94A3B8] border-[#232D42] hover:text-[#F8FAFC]"}`,
-											children: t.timeStudy.lineTemplateNone
-										})]
-									})]
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
+									className: `block text-xs font-bold ${isLight ? "text-[#1E242B]" : "text-[#F8FAFC]"}`,
+									children: t.timeStudy.lineTemplateLabel
 								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 									className: "grid grid-cols-2 sm:grid-cols-5 gap-2.5",
 									children: LINE_TEMPLATE_DEFS.map((tpl) => {
@@ -46337,170 +47178,202 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 					}),
 					sub === "layout" && (() => {
 						const activeLayoutTemplate = state.settings.lineTemplate || "zigzag";
+						const activeTemplateDef = LINE_TEMPLATE_DEFS.find((tpl) => tpl.id === activeLayoutTemplate) || LINE_TEMPLATE_DEFS[0];
 						return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 							className: `${cardBg} border rounded-xl -mx-2 sm:-mx-3 p-1.5 sm:p-2 shadow-sm flex-1 flex flex-col min-h-0`,
-							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "flex items-center gap-1.5 overflow-x-auto touch-pan-x pb-1.5 shrink-0 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden",
-								children: LINE_TEMPLATE_DEFS.map((tpl) => {
-									const isActive = activeLayoutTemplate === tpl.id;
-									return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "flex items-center pb-1.5 shrink-0",
+									children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+										className: `inline-flex items-center whitespace-nowrap px-2.5 py-1 rounded-md text-[9.5px] sm:text-[10px] font-extrabold tracking-wide border ${isLight ? "bg-[#ECFDF5] border-[#10B981] text-[#065F46]" : "bg-[#0B231D] border-[#10B981] text-[#6EE7B7]"}`,
+										children: activeTemplateDef.name
+									})
+								}),
+								swapSourceIndex !== null && cycles[swapSourceIndex] && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: `mb-1.5 px-2.5 py-1.5 rounded-lg border flex items-center justify-between gap-2 text-[11px] font-semibold shrink-0 ${isLight ? "bg-[#EEF2FF] border-[#818CF8] text-[#312E81]" : "bg-[#1E1B4B]/70 border-[#6366F1]/60 text-[#E0E7FF]"}`,
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "flex items-center gap-1.5 min-w-0",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowLeftRight, { className: "w-3.5 h-3.5 shrink-0 text-[#4F46E5]" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "truncate",
+											children: t.timeStudy.swapPromptBanner(swapSourceIndex + 1, cycles[swapSourceIndex].element || `${t.timeStudy.processPrefix}${swapSourceIndex + 1}`)
+										})]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 										type: "button",
-										onClick: (e) => {
-											e.currentTarget.scrollIntoView({
-												behavior: "smooth",
-												block: "nearest",
-												inline: "center"
-											});
-											setTemplateDraft(tpl.id);
-											onUpdateState((prev) => ({
-												...prev,
-												settings: {
-													...prev.settings,
-													lineTemplate: tpl.id,
-													lineTemplateRows: prev.settings.lineTemplateRows || 9
-												}
-											}));
-										},
-										className: `shrink-0 whitespace-nowrap px-2.5 py-1 rounded-md text-[9.5px] sm:text-[10px] font-extrabold tracking-wide border transition-colors ${isActive ? isLight ? "bg-[#ECFDF5] border-[#10B981] text-[#065F46]" : "bg-[#0B231D] border-[#10B981] text-[#6EE7B7]" : isLight ? "bg-[#FAF9F5] hover:bg-[#E7E3DB] border-[#D5D2CA] text-[#475569]" : "bg-[#090D16] hover:bg-[#161E2E] border-[#232D42] text-[#94A3B8]"}`,
-										children: tpl.name
-									}, tpl.id);
+										onClick: () => setSwapSourceIndex(null),
+										className: `shrink-0 px-2 py-0.5 rounded-md text-[10px] font-bold border transition-colors flex items-center gap-1 ${isLight ? "bg-white hover:bg-[#E0E7FF] border-[#C7D2FE] text-[#312E81]" : "bg-[#312E81] hover:bg-[#3730A3] border-[#4F46E5] text-white"}`,
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(X, { className: "w-3 h-3" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.common.cancel })]
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: `border ${isLight ? "border-[#D5D2CA]" : "border-[#1E293B]"} rounded-lg ${subSurface} flex-1 min-h-0 flex flex-col gap-1 p-1 sm:p-1.5 overflow-hidden`,
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "flex-1 min-h-0 flex items-stretch gap-1",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											ref: layoutScrollRef,
+											onScroll: syncLayoutScrollState,
+											className: "flex-1 min-w-0 overflow-auto flex flex-col [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden",
+											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(LineLayoutGrid, {
+												templateId: activeLayoutTemplate,
+												rows: state.settings.lineTemplateRows || 9,
+												cycles,
+												taktTime,
+												avgSec,
+												unit,
+												top3Ids,
+												swRunning,
+												swPaused,
+												swElapsedMs,
+												isLight,
+												pcsPerHourShort: t.timeStudy.pcsPerHourShort,
+												extraCyclesLabel: t.timeStudy.extraCyclesBadge,
+												swapSourceIndex,
+												swapSourceTag: t.timeStudy.swapSourceTag,
+												onLongPressCycle: (c, idx) => {
+													setSwapSourceIndex(null);
+													setCellMenuTarget({
+														cycle: c,
+														index: idx
+													});
+												},
+												onSwapSelectCycle: (targetIdx) => {
+													if (swapSourceIndex === null) return;
+													if (targetIdx === swapSourceIndex) {
+														setSwapSourceIndex(null);
+														return;
+													}
+													const srcIdx = swapSourceIndex;
+													onUpdateState((prev) => {
+														const nextCycles = [...prev.timeStudy.cycles];
+														if (!nextCycles[srcIdx] || !nextCycles[targetIdx]) return prev;
+														const temp = nextCycles[srcIdx];
+														nextCycles[srcIdx] = nextCycles[targetIdx];
+														nextCycles[targetIdx] = temp;
+														return {
+															...prev,
+															timeStudy: {
+																...prev.timeStudy,
+																cycles: nextCycles
+															}
+														};
+													});
+													setSwapSourceIndex(null);
+													onShowToast(t.timeStudy.swapSuccessToast(srcIdx + 1, targetIdx + 1));
+												},
+												onEditCycle: (c, idx) => setEditingCycle({
+													id: c.id,
+													index: idx,
+													sec: (c.durationMs / 1e3).toFixed(1),
+													element: c.element,
+													operator: c.operator || "",
+													machine: c.machine || ""
+												})
+											})
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											ref: layoutTrackRef,
+											role: "scrollbar",
+											"aria-orientation": "vertical",
+											"aria-label": "Geser tampilan layout vertikal",
+											"aria-valuenow": Math.round(layoutScrollState.thumbTopPct),
+											onPointerDown: (e) => {
+												e.preventDefault();
+												layoutDraggingRef.current = true;
+												e.currentTarget.setPointerCapture(e.pointerId);
+												handleLayoutTrackPointer(e.clientY);
+											},
+											onPointerMove: (e) => {
+												if (!layoutDraggingRef.current) return;
+												handleLayoutTrackPointer(e.clientY);
+											},
+											onPointerUp: (e) => {
+												layoutDraggingRef.current = false;
+												if (e.currentTarget.hasPointerCapture(e.pointerId)) e.currentTarget.releasePointerCapture(e.pointerId);
+											},
+											onPointerCancel: () => {
+												layoutDraggingRef.current = false;
+											},
+											className: `relative w-3.5 sm:w-4 shrink-0 rounded-full border touch-none select-none cursor-pointer transition-colors ${isLight ? "bg-[#E7E3DB] border-[#D5D2CA]" : "bg-[#090D16] border-[#1E293B]"}`,
+											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+												style: {
+													top: `${layoutScrollState.thumbTopPct}%`,
+													height: `${layoutScrollState.thumbHeightPct}%`
+												},
+												className: `absolute left-0.5 right-0.5 rounded-full flex items-center justify-center transition-[background-color] ${layoutScrollState.canScroll ? isLight ? "bg-[#2E7D5B]/80 hover:bg-[#2E7D5B]" : "bg-[#10B981]/80 hover:bg-[#10B981]" : isLight ? "bg-[#CBD5E1]" : "bg-[#334155]"}`,
+												children: layoutScrollState.canScroll && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "flex flex-col gap-0.5 pointer-events-none",
+													children: [
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-1.5 h-0.5 rounded-full bg-white/85" }),
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-1.5 h-0.5 rounded-full bg-white/85" }),
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-1.5 h-0.5 rounded-full bg-white/85" })
+													]
+												})
+											})
+										})]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+										className: "flex items-center gap-1 shrink-0",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											ref: layoutHTrackRef,
+											role: "scrollbar",
+											"aria-orientation": "horizontal",
+											"aria-label": "Geser tampilan layout horizontal",
+											"aria-valuenow": Math.round(layoutHScrollState.thumbLeftPct),
+											onPointerDown: (e) => {
+												e.preventDefault();
+												layoutHDraggingRef.current = true;
+												e.currentTarget.setPointerCapture(e.pointerId);
+												handleLayoutHTrackPointer(e.clientX);
+											},
+											onPointerMove: (e) => {
+												if (!layoutHDraggingRef.current) return;
+												handleLayoutHTrackPointer(e.clientX);
+											},
+											onPointerUp: (e) => {
+												layoutHDraggingRef.current = false;
+												if (e.currentTarget.hasPointerCapture(e.pointerId)) e.currentTarget.releasePointerCapture(e.pointerId);
+											},
+											onPointerCancel: () => {
+												layoutHDraggingRef.current = false;
+											},
+											className: `relative flex-1 h-3.5 sm:h-4 rounded-full border touch-none select-none cursor-pointer transition-colors ${isLight ? "bg-[#E7E3DB] border-[#D5D2CA]" : "bg-[#090D16] border-[#1E293B]"}`,
+											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+												style: {
+													left: `${layoutHScrollState.thumbLeftPct}%`,
+													width: `${layoutHScrollState.thumbWidthPct}%`
+												},
+												className: `absolute top-0.5 bottom-0.5 rounded-full flex items-center justify-center transition-[background-color] ${layoutHScrollState.canScroll ? isLight ? "bg-[#2E7D5B]/80 hover:bg-[#2E7D5B]" : "bg-[#10B981]/80 hover:bg-[#10B981]" : isLight ? "bg-[#CBD5E1]" : "bg-[#334155]"}`,
+												children: layoutHScrollState.canScroll && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+													className: "flex items-center gap-0.5 pointer-events-none",
+													children: [
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-0.5 h-1.5 rounded-full bg-white/85" }),
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-0.5 h-1.5 rounded-full bg-white/85" }),
+														/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-0.5 h-1.5 rounded-full bg-white/85" })
+													]
+												})
+											})
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+											className: "w-3.5 sm:w-4 shrink-0",
+											"aria-hidden": "true"
+										})]
+									})]
 								})
-							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-								className: `border ${isLight ? "border-[#D5D2CA]" : "border-[#1E293B]"} rounded-lg ${subSurface} flex-1 min-h-0 flex flex-col gap-1 p-1 sm:p-1.5 overflow-hidden`,
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "flex-1 min-h-0 flex items-stretch gap-1",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										ref: layoutScrollRef,
-										onScroll: syncLayoutScrollState,
-										className: "flex-1 min-w-0 overflow-auto flex flex-col [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden",
-										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(LineLayoutGrid, {
-											templateId: activeLayoutTemplate,
-											rows: state.settings.lineTemplateRows || 9,
-											cycles,
-											taktTime,
-											avgSec,
-											unit,
-											top3Ids,
-											swRunning,
-											swPaused,
-											swElapsedMs,
-											isLight,
-											pcsPerHourShort: t.timeStudy.pcsPerHourShort,
-											extraCyclesLabel: t.timeStudy.extraCyclesBadge,
-											onEditCycle: (c, idx) => setEditingCycle({
-												id: c.id,
-												index: idx,
-												sec: (c.durationMs / 1e3).toFixed(1),
-												element: c.element,
-												operator: c.operator || "",
-												machine: c.machine || ""
-											})
-										})
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										ref: layoutTrackRef,
-										role: "scrollbar",
-										"aria-orientation": "vertical",
-										"aria-label": "Geser tampilan layout vertikal",
-										"aria-valuenow": Math.round(layoutScrollState.thumbTopPct),
-										onPointerDown: (e) => {
-											e.preventDefault();
-											layoutDraggingRef.current = true;
-											e.currentTarget.setPointerCapture(e.pointerId);
-											handleLayoutTrackPointer(e.clientY);
-										},
-										onPointerMove: (e) => {
-											if (!layoutDraggingRef.current) return;
-											handleLayoutTrackPointer(e.clientY);
-										},
-										onPointerUp: (e) => {
-											layoutDraggingRef.current = false;
-											if (e.currentTarget.hasPointerCapture(e.pointerId)) e.currentTarget.releasePointerCapture(e.pointerId);
-										},
-										onPointerCancel: () => {
-											layoutDraggingRef.current = false;
-										},
-										className: `relative w-3.5 sm:w-4 shrink-0 rounded-full border touch-none select-none cursor-pointer transition-colors ${isLight ? "bg-[#E7E3DB] border-[#D5D2CA]" : "bg-[#090D16] border-[#1E293B]"}`,
-										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											style: {
-												top: `${layoutScrollState.thumbTopPct}%`,
-												height: `${layoutScrollState.thumbHeightPct}%`
-											},
-											className: `absolute left-0.5 right-0.5 rounded-full flex items-center justify-center transition-[background-color] ${layoutScrollState.canScroll ? isLight ? "bg-[#2E7D5B]/80 hover:bg-[#2E7D5B]" : "bg-[#10B981]/80 hover:bg-[#10B981]" : isLight ? "bg-[#CBD5E1]" : "bg-[#334155]"}`,
-											children: layoutScrollState.canScroll && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "flex flex-col gap-0.5 pointer-events-none",
-												children: [
-													/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-1.5 h-0.5 rounded-full bg-white/85" }),
-													/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-1.5 h-0.5 rounded-full bg-white/85" }),
-													/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-1.5 h-0.5 rounded-full bg-white/85" })
-												]
-											})
-										})
-									})]
-								}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-									className: "flex items-center gap-1 shrink-0",
-									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										ref: layoutHTrackRef,
-										role: "scrollbar",
-										"aria-orientation": "horizontal",
-										"aria-label": "Geser tampilan layout horizontal",
-										"aria-valuenow": Math.round(layoutHScrollState.thumbLeftPct),
-										onPointerDown: (e) => {
-											e.preventDefault();
-											layoutHDraggingRef.current = true;
-											e.currentTarget.setPointerCapture(e.pointerId);
-											handleLayoutHTrackPointer(e.clientX);
-										},
-										onPointerMove: (e) => {
-											if (!layoutHDraggingRef.current) return;
-											handleLayoutHTrackPointer(e.clientX);
-										},
-										onPointerUp: (e) => {
-											layoutHDraggingRef.current = false;
-											if (e.currentTarget.hasPointerCapture(e.pointerId)) e.currentTarget.releasePointerCapture(e.pointerId);
-										},
-										onPointerCancel: () => {
-											layoutHDraggingRef.current = false;
-										},
-										className: `relative flex-1 h-3.5 sm:h-4 rounded-full border touch-none select-none cursor-pointer transition-colors ${isLight ? "bg-[#E7E3DB] border-[#D5D2CA]" : "bg-[#090D16] border-[#1E293B]"}`,
-										children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-											style: {
-												left: `${layoutHScrollState.thumbLeftPct}%`,
-												width: `${layoutHScrollState.thumbWidthPct}%`
-											},
-											className: `absolute top-0.5 bottom-0.5 rounded-full flex items-center justify-center transition-[background-color] ${layoutHScrollState.canScroll ? isLight ? "bg-[#2E7D5B]/80 hover:bg-[#2E7D5B]" : "bg-[#10B981]/80 hover:bg-[#10B981]" : isLight ? "bg-[#CBD5E1]" : "bg-[#334155]"}`,
-											children: layoutHScrollState.canScroll && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-												className: "flex items-center gap-0.5 pointer-events-none",
-												children: [
-													/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-0.5 h-1.5 rounded-full bg-white/85" }),
-													/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-0.5 h-1.5 rounded-full bg-white/85" }),
-													/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "w-0.5 h-1.5 rounded-full bg-white/85" })
-												]
-											})
-										})
-									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-										className: "w-3.5 sm:w-4 shrink-0",
-										"aria-hidden": "true"
-									})]
-								})]
-							})]
+							]
 						});
 					})()
 				]
 			}), sub !== "setting" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: `sticky bottom-0 z-30 -mx-4 sm:-mx-6 px-4 sm:px-6 ${sub === "layout" ? layoutMetricsOpen ? "pt-1.5 pb-[max(0.65rem,env(safe-area-inset-bottom))] space-y-2" : "pt-1 pb-[max(0.4rem,env(safe-area-inset-bottom))]" : "pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] space-y-2.5"} border-t backdrop-blur-md md:rounded-b-[20px] ${isLight ? "bg-[#F6F5F0]/95 border-[#D5D2CA]" : "bg-[#090D16]/95 border-[#1E293B]"}`,
+				className: `sticky bottom-0 z-30 -mx-4 sm:-mx-6 px-4 sm:px-6 ${sub === "layout" ? layoutMetricsOpen ? "pt-1.5 pb-[max(0.65rem,env(safe-area-inset-bottom))] space-y-2" : "pt-1 pb-[max(0.4rem,env(safe-area-inset-bottom))]" : sub === "analisis" ? "pt-1.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] space-y-2" : "pt-2.5 pb-[max(0.75rem,env(safe-area-inset-bottom))] space-y-2.5"} border-t backdrop-blur-md md:rounded-b-[20px] ${isLight ? "bg-[#F6F5F0]/95 border-[#D5D2CA]" : "bg-[#090D16]/95 border-[#1E293B]"}`,
 				children: [
-					sub === "layout" && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+					(sub === "layout" || sub === "analisis") && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 						className: "flex justify-center",
 						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 							type: "button",
-							onClick: () => setLayoutMetricsOpen((v) => !v),
-							"aria-expanded": layoutMetricsOpen,
+							onClick: () => sub === "layout" ? setLayoutMetricsOpen((v) => !v) : setAnalisisMetricsOpen((v) => !v),
+							"aria-expanded": sub === "layout" ? layoutMetricsOpen : analisisMetricsOpen,
 							"aria-label": "Toggle ringkasan metrik",
 							className: `w-12 h-6 rounded-lg border flex items-center justify-center transition-colors ${isLight ? "bg-[#EFECE6] hover:bg-[#E4E0D8] border-[#D5D2CA] text-[#475569]" : "bg-[#121826] hover:bg-[#1B2438] border-[#1E293B] text-[#94A3B8]"}`,
-							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronUp, { className: `w-4 h-4 transition-transform duration-200 ${layoutMetricsOpen ? "rotate-180" : ""}` })
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChevronUp, { className: `w-4 h-4 transition-transform duration-200 ${(sub === "layout" ? layoutMetricsOpen : analisisMetricsOpen) ? "rotate-180" : ""}` })
 						})
 					}),
-					(sub !== "layout" || layoutMetricsOpen) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+					(sub === "stopwatch" || sub === "layout" && layoutMetricsOpen || sub === "analisis" && analisisMetricsOpen) && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: `${isLight ? "bg-[#EFECE6] border-[#D5D2CA]" : subSurface} border rounded-xl grid grid-cols-2 sm:grid-cols-5 divide-y sm:divide-y-0 sm:divide-x ${isLight ? "divide-[#D5D2CA]" : "divide-[#1E293B]"} text-center shadow-sm`,
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
@@ -46571,14 +47444,14 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 						]
 					}),
 					sub !== "layout" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "grid grid-cols-2 sm:grid-cols-4 gap-2.5",
+						className: "grid grid-cols-4 gap-1.5 sm:gap-2.5",
 						children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 								type: "button",
 								onClick: stopStopwatch,
 								disabled: !swRunning && !swPaused,
-								className: `py-3.5 px-3 rounded-xl font-extrabold text-xs sm:text-sm tracking-wide flex items-center justify-center gap-2 border transition-all active:scale-[0.98] ${swRunning || swPaused ? "bg-[#7F1D2E] hover:bg-[#991B32] text-[#FECDD3] border-[#F43F5E]/40 shadow-md" : isLight ? "bg-[#EAE6DE] text-[#A8A29E] border-[#D5D2CA] cursor-not-allowed" : "bg-[#4C1722]/70 text-[#9F5867] border-[#6B2130]/50 cursor-not-allowed"}`,
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Square, { className: "w-3 h-3 fill-current shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: `min-w-0 py-3 sm:py-3.5 px-1 sm:px-3 rounded-xl font-extrabold text-[10.5px] sm:text-sm tracking-wide flex items-center justify-center gap-1 sm:gap-2 border transition-all active:scale-[0.98] ${swRunning || swPaused ? "bg-[#7F1D2E] hover:bg-[#991B32] text-[#FECDD3] border-[#F43F5E]/40 shadow-md" : isLight ? "bg-[#EAE6DE] text-[#A8A29E] border-[#D5D2CA] cursor-not-allowed" : "bg-[#4C1722]/70 text-[#9F5867] border-[#6B2130]/50 cursor-not-allowed"}`,
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Square, { className: "w-2.5 h-2.5 sm:w-3 sm:h-3 fill-current shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "truncate",
 									children: t.common.stop
 								})]
@@ -46586,8 +47459,8 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 							/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 								type: "button",
 								onClick: resetStopwatch,
-								className: `py-3.5 px-3 rounded-xl font-bold text-xs sm:text-sm tracking-wide flex items-center justify-center gap-2 border transition-all active:scale-[0.98] ${isLight ? "bg-[#EAE6DE] hover:bg-[#DFDBD2] text-[#334155] border-[#D5D2CA]" : "bg-[#1E2533] hover:bg-[#283144] text-[#E2E8F0] border-[#2F3A4F]"}`,
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RotateCcw, { className: "w-4 h-4 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: `min-w-0 py-3 sm:py-3.5 px-1 sm:px-3 rounded-xl font-bold text-[10.5px] sm:text-sm tracking-wide flex items-center justify-center gap-1 sm:gap-2 border transition-all active:scale-[0.98] ${isLight ? "bg-[#EAE6DE] hover:bg-[#DFDBD2] text-[#334155] border-[#D5D2CA]" : "bg-[#1E2533] hover:bg-[#283144] text-[#E2E8F0] border-[#2F3A4F]"}`,
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(RotateCcw, { className: "w-3 h-3 sm:w-4 sm:h-4 shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "truncate",
 									children: t.common.reset
 								})]
@@ -46596,8 +47469,8 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 								type: "button",
 								onClick: togglePauseStopwatch,
 								disabled: !swRunning && !swPaused,
-								className: `py-3.5 px-3 rounded-xl font-extrabold text-xs sm:text-sm tracking-wide flex items-center justify-center gap-2 border transition-all active:scale-[0.98] ${swPaused ? "bg-[#F59E0B] hover:bg-[#D97706] text-[#052E16] border-[#FBBF24] shadow-md" : swRunning ? isLight ? "bg-[#FEF3C7] hover:bg-[#FDE68A] text-[#B45309] border-[#F59E0B]/40 shadow-md" : "bg-[#78350F]/45 hover:bg-[#92400E]/60 text-[#FCD34D] border-[#F59E0B]/40 shadow-md" : isLight ? "bg-[#EAE6DE] text-[#A8A29E] border-[#D5D2CA] cursor-not-allowed" : "bg-[#1E2533]/60 text-[#64748B] border-[#2F3A4F]/60 cursor-not-allowed"}`,
-								children: [swPaused ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Play, { className: "w-3.5 h-3.5 fill-current shrink-0" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Pause, { className: "w-3.5 h-3.5 fill-current shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								className: `min-w-0 py-3 sm:py-3.5 px-1 sm:px-3 rounded-xl font-extrabold text-[10.5px] sm:text-sm tracking-wide flex items-center justify-center gap-1 sm:gap-2 border transition-all active:scale-[0.98] ${swPaused ? "bg-[#F59E0B] hover:bg-[#D97706] text-[#052E16] border-[#FBBF24] shadow-md" : swRunning ? isLight ? "bg-[#FEF3C7] hover:bg-[#FDE68A] text-[#B45309] border-[#F59E0B]/40 shadow-md" : "bg-[#78350F]/45 hover:bg-[#92400E]/60 text-[#FCD34D] border-[#F59E0B]/40 shadow-md" : isLight ? "bg-[#EAE6DE] text-[#A8A29E] border-[#D5D2CA] cursor-not-allowed" : "bg-[#1E2533]/60 text-[#64748B] border-[#2F3A4F]/60 cursor-not-allowed"}`,
+								children: [swPaused ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Play, { className: "w-3 h-3 sm:w-3.5 sm:h-3.5 fill-current shrink-0" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Pause, { className: "w-3 h-3 sm:w-3.5 sm:h-3.5 fill-current shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "truncate",
 									children: swPaused ? t.common.resume : t.common.pause
 								})]
@@ -46605,14 +47478,14 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
 								type: "button",
 								onClick: handleStartOrLap,
-								className: `py-3.5 px-3 rounded-xl font-extrabold text-xs sm:text-sm tracking-wide flex items-center justify-center gap-1.5 shadow-md transition-all active:scale-[0.98] ${swRunning ? "bg-[#5850EC] hover:bg-[#4F46E5] text-white" : "bg-[#10B981] hover:bg-[#059669] text-[#052E16]"}`,
+								className: `min-w-0 py-3 sm:py-3.5 px-1 sm:px-3 rounded-xl font-extrabold text-[10.5px] sm:text-sm tracking-wide flex items-center justify-center gap-1 sm:gap-1.5 shadow-md transition-all active:scale-[0.98] ${swRunning ? "bg-[#5850EC] hover:bg-[#4F46E5] text-white" : "bg-[#10B981] hover:bg-[#059669] text-[#052E16]"}`,
 								children: swRunning ? /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-									className: "text-base leading-none shrink-0",
+									className: "text-sm sm:text-base leading-none shrink-0",
 									children: "+"
 								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "truncate",
 									children: t.timeStudy.lapCycleBtn
-								})] }) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Play, { className: "w-3.5 h-3.5 fill-current shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+								})] }) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Play, { className: "w-3 h-3 sm:w-3.5 sm:h-3.5 fill-current shrink-0" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 									className: "truncate",
 									children: t.common.start
 								})] })
@@ -46621,6 +47494,58 @@ var TimeStudyView = ({ state, onUpdateState, onNavigate, onShowToast }) => {
 					})
 				]
 			})]
+		}),
+		/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Modal, {
+			open: Boolean(cellMenuTarget),
+			title: cellMenuTarget ? `#${cellMenuTarget.index + 1} · ${cellMenuTarget.cycle.element || `${t.timeStudy.processPrefix}${cellMenuTarget.index + 1}`}` : "",
+			onClose: () => setCellMenuTarget(null),
+			children: cellMenuTarget && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "space-y-2.5",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "rounded-xl bg-[#FAF9F5] border border-[#D5D2CA] px-3 py-2 flex items-center justify-between text-xs",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "text-[#5A626A] font-medium truncate",
+							children: [cellMenuTarget.cycle.operator, cellMenuTarget.cycle.machine].filter(Boolean).join(" · ") || "-"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+							className: "font-extrabold font-mono-tabular text-[#1E242B] shrink-0",
+							children: formatUnitDuration(cellMenuTarget.cycle.durationMs / 1e3, unit)
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+						type: "button",
+						onClick: () => {
+							setSwapSourceIndex(cellMenuTarget.index);
+							setCellMenuTarget(null);
+						},
+						className: "w-full py-2.5 px-4 rounded-xl bg-[#4F46E5] hover:bg-[#4338CA] text-white font-bold text-xs flex items-center justify-center gap-2 shadow-sm transition-colors",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowLeftRight, { className: "w-4 h-4" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.timeStudy.swapActionLabel })]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+						type: "button",
+						onClick: () => {
+							const target = cellMenuTarget;
+							setCellMenuTarget(null);
+							setEditingCycle({
+								id: target.cycle.id,
+								index: target.index,
+								sec: (target.cycle.durationMs / 1e3).toFixed(1),
+								element: target.cycle.element,
+								operator: target.cycle.operator || "",
+								machine: target.cycle.machine || ""
+							});
+						},
+						className: "w-full py-2.5 px-4 rounded-xl bg-[#2C353F] hover:bg-[#1E242B] text-[#F6F5F0] font-semibold text-xs flex items-center justify-center gap-2 transition-colors",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Pencil, { className: "w-3.5 h-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: t.timeStudy.swapEditLabel })]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+						type: "button",
+						onClick: () => setCellMenuTarget(null),
+						className: "w-full py-2 px-4 rounded-xl border border-[#D5D2CA] text-[#5A626A] hover:text-[#1E242B] font-semibold text-xs transition-colors",
+						children: t.common.cancel
+					})
+				]
+			})
 		}),
 		/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Modal, {
 			open: Boolean(editingCycle),
@@ -46745,7 +47670,8 @@ function useOnlineStatus() {
 // src/App.tsx
 function App() {
 	const [state, setState] = (0, import_react.useState)(() => loadInitialState());
-	const [showSplash, setShowSplash] = (0, import_react.useState)(true);
+	const [showIntro, setShowIntro] = (0, import_react.useState)(true);
+	const [introHiding, setIntroHiding] = (0, import_react.useState)(false);
 	const [toasts, setToasts] = (0, import_react.useState)([]);
 	const [langMenuOpen, setLangMenuOpen] = (0, import_react.useState)(false);
 	const isOnline = useOnlineStatus();
@@ -46762,6 +47688,20 @@ function App() {
 			localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
 		} catch {}
 	}, [state]);
+	(0, import_react.useEffect)(() => {
+		if (!showIntro) return;
+		let completeTimer;
+		const holdTimer = window.setTimeout(() => {
+			setIntroHiding(true);
+			completeTimer = window.setTimeout(() => {
+				setShowIntro(false);
+			}, 400);
+		}, 2600);
+		return () => {
+			window.clearTimeout(holdTimer);
+			if (completeTimer !== void 0) window.clearTimeout(completeTimer);
+		};
+	}, [showIntro]);
 	(0, import_react.useEffect)(() => {
 		if (!langMenuOpen) return;
 		const handleOutside = (e) => {
@@ -46831,13 +47771,120 @@ function App() {
 			timeStudyLightMode: !prev.timeStudyLightMode
 		}));
 	}, []);
+	const handleSkipIntro = (0, import_react.useCallback)(() => {
+		if (!showIntro || introHiding) return;
+		setIntroHiding(true);
+		window.setTimeout(() => {
+			setShowIntro(false);
+		}, 250);
+	}, [showIntro, introHiding]);
+	if (showIntro) return /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+		onClick: handleSkipIntro,
+		className: `min-h-dvh w-full flex flex-col justify-between items-center px-6 py-5 sm:py-8 text-center cursor-pointer overflow-y-auto transition-opacity duration-400 ${introHiding ? "opacity-0 pointer-events-none" : "opacity-100"}`,
+		style: {
+			background: "radial-gradient(circle at 50% 44%, #1A1D21 0%, #101215 58%, #08090B 100%)",
+			color: "#FFFFFF"
+		},
+		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", { className: "w-full h-2 shrink-0" }),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+				className: "relative flex flex-col items-center justify-center my-auto py-2 splash-logo-anim",
+				children: [
+					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "relative flex items-center justify-center mb-3 sm:mb-5",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+							className: "macbook-halo absolute w-[min(62vw,46dvh,18rem)] h-[min(62vw,46dvh,18rem)] rounded-full pointer-events-none",
+							style: {
+								background: "radial-gradient(circle, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.08) 42%, rgba(255, 255, 255, 0) 70%)",
+								filter: "blur(26px)"
+							},
+							"aria-hidden": "true"
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+							className: "macbook-logo-lit relative z-10 w-[min(52vw,38dvh,15rem)] h-[min(52vw,38dvh,15rem)] flex items-center justify-center",
+							children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("svg", {
+								viewBox: "0 0 300 300",
+								className: "w-full h-full select-none",
+								shapeRendering: "geometricPrecision",
+								role: "img",
+								"aria-label": "Logo Time & Motion Study by Haryan App",
+								children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", {
+									fill: "#FFFFFF",
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+											x: "128",
+											y: "30",
+											width: "44",
+											height: "18",
+											rx: "4.5"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+											x: "139.5",
+											y: "47",
+											width: "21",
+											height: "19"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("g", {
+											transform: "translate(150 165) rotate(45)",
+											children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+												x: "-7.5",
+												y: "-115",
+												width: "15",
+												height: "16"
+											}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+												x: "-15",
+												y: "-127",
+												width: "30",
+												height: "13.5",
+												rx: "3"
+											})]
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M 171 266.347 A 103.5 103.5 0 1 0 129 266.347 L 129 132.5 L 108 132.5 L 108 244.033 A 89.5 89.5 0 1 1 192 244.033 L 192 134 L 171 155 Z" }),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("rect", {
+											x: "128",
+											y: "186.5",
+											width: "44",
+											height: "18"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("circle", {
+											cx: "150",
+											cy: "165",
+											r: "10"
+										}),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M 146.2 165 L 147.4 97.5 A 2.6 2.6 0 0 1 152.6 97.5 L 153.8 165 Z" }),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("g", {
+											transform: "translate(150 165) rotate(45)",
+											children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("path", { d: "M -3.8 0 L -2.6 -67.5 A 2.6 2.6 0 0 1 2.6 -67.5 L 3.8 0 Z" })
+										})
+									]
+								})
+							})
+						})]
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
+						className: "macbook-text-lit relative z-10 text-[clamp(1.05rem,2.8vw,1.45rem)] font-bold tracking-wide text-white px-2",
+						children: "Time & Motion Study"
+					}),
+					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+						className: "relative z-10 text-xs sm:text-sm font-medium tracking-wider text-[#B8B4AC] mt-1",
+						children: "by Haryan App"
+					})
+				]
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+				className: "w-full max-w-md pt-2 shrink-0",
+				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+					className: "text-[11px] sm:text-xs italic text-[#D6D3CD]/90 leading-relaxed",
+					children: "“What is made with your whole heart will be received with an open heart”"
+				})
+			})
+		]
+	});
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 		"data-theme": isDarkMode ? "dark" : "light",
 		className: `min-h-dvh w-full flex items-stretch justify-center safe-area-shell app-frame-outer transition-colors duration-200 ${isDarkMode ? "bg-[#05080F]" : "bg-[#E8E6DF]"}`,
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 			className: `relative app-frame flex flex-col overflow-x-clip transition-colors duration-200 ${isTimeStudy && state.timeStudySubTab === "layout" ? "h-dvh md:h-[calc(100dvh-2rem)] overflow-y-hidden" : ""} ${isDarkMode ? "bg-[#090D16] md:border md:border-[#1E293B] shadow-[0_28px_70px_rgba(0,0,0,0.45)]" : "bg-[#F6F5F0] md:border md:border-[#D5D2CA] shadow-[0_20px_50px_rgba(30,36,43,0.12)]"}`,
 			children: [
-				showSplash && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(SplashScreen, { onComplete: () => setShowSplash(false) }),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("svg", {
 					className: `absolute inset-0 w-full h-full pointer-events-none z-0 ${isDarkMode || isTimeStudy ? "opacity-[0.06]" : "opacity-45"}`,
 					viewBox: "0 0 430 880",
@@ -47935,6 +48982,10 @@ registerSW({ immediate: true });
     margin-bottom: calc(var(--spacing) * 6);
   }
 
+  .mb-8 {
+    margin-bottom: calc(var(--spacing) * 8);
+  }
+
   .ml-0 {
     margin-left: 0;
   }
@@ -48035,6 +49086,10 @@ registerSW({ immediate: true });
 
   .h-2 {
     height: calc(var(--spacing) * 2);
+  }
+
+  .h-2\.5 {
+    height: calc(var(--spacing) * 2.5);
   }
 
   .h-3 {
@@ -48253,6 +49308,14 @@ registerSW({ immediate: true });
     width: calc(var(--spacing) * 1.5);
   }
 
+  .w-2 {
+    width: calc(var(--spacing) * 2);
+  }
+
+  .w-2\.5 {
+    width: calc(var(--spacing) * 2.5);
+  }
+
   .w-3 {
     width: calc(var(--spacing) * 3);
   }
@@ -48335,6 +49398,10 @@ registerSW({ immediate: true });
 
   .w-72 {
     width: calc(var(--spacing) * 72);
+  }
+
+  .w-\[70px\] {
+    width: 70px;
   }
 
   .w-\[90\%\] {
@@ -48445,8 +49512,8 @@ registerSW({ immediate: true });
     min-width: 740px;
   }
 
-  .min-w-\[min\(100\%\,260px\)\] {
-    min-width: min(100%, 260px);
+  .min-w-\[min\(100\%\,280px\)\] {
+    min-width: min(100%, 280px);
   }
 
   .min-w-full {
@@ -48572,12 +49639,20 @@ registerSW({ immediate: true });
     grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 
-  .grid-cols-\[minmax\(160px\,1fr\)_24px_minmax\(160px\,1fr\)\] {
-    grid-template-columns: minmax(160px, 1fr) 24px minmax(160px, 1fr);
-  }
-
   .grid-cols-\[minmax\(160px\,1fr\)_28px_minmax\(160px\,1fr\)\] {
     grid-template-columns: minmax(160px, 1fr) 28px minmax(160px, 1fr);
+  }
+
+  .grid-cols-\[minmax\(160px\,1fr\)_32px_minmax\(160px\,1fr\)\] {
+    grid-template-columns: minmax(160px, 1fr) 32px minmax(160px, 1fr);
+  }
+
+  .grid-cols-\[minmax\(220px\,1fr\)_26px\] {
+    grid-template-columns: minmax(220px, 1fr) 26px;
+  }
+
+  .grid-cols-\[minmax\(220px\,1fr\)_28px\] {
+    grid-template-columns: minmax(220px, 1fr) 28px;
   }
 
   .flex-col {
@@ -48873,6 +49948,10 @@ registerSW({ immediate: true });
     border-color: oklab(34.791% -.00483581 -.039492 / .6);
   }
 
+  .border-\[\#4F46E5\] {
+    border-color: #4f46e5;
+  }
+
   .border-\[\#6B2130\]\/50 {
     border-color: oklab(36.7124% .103136 .0217165 / .5);
   }
@@ -48933,6 +50012,14 @@ registerSW({ immediate: true });
     border-color: #323c52;
   }
 
+  .border-\[\#818CF8\] {
+    border-color: #818cf8;
+  }
+
+  .border-\[\#6366F1\]\/60 {
+    border-color: oklab(58.5404% .0252827 -.202483 / .6);
+  }
+
   .border-\[\#263147\] {
     border-color: #263147;
   }
@@ -48947,6 +50034,10 @@ registerSW({ immediate: true });
 
   .border-\[\#B83A3A\]\/40 {
     border-color: oklab(53.2792% .147798 .0674177 / .4);
+  }
+
+  .border-\[\#C7D2FE\] {
+    border-color: #c7d2fe;
   }
 
   .border-\[\#C27803\] {
@@ -49117,6 +50208,10 @@ registerSW({ immediate: true });
     background-color: #0f2922;
   }
 
+  .bg-\[\#1E1B4B\]\/70 {
+    background-color: oklab(25.7333% .0168474 -.084403 / .7);
+  }
+
   .bg-\[\#1E1B24\]\/80 {
     background-color: oklab(22.9582% .00890701 -.0152767 / .8);
   }
@@ -49171,6 +50266,10 @@ registerSW({ immediate: true });
 
   .bg-\[\#4C1722\]\/70 {
     background-color: oklab(29.3146% .0789729 .0153586 / .7);
+  }
+
+  .bg-\[\#4F46E5\] {
+    background-color: #4f46e5;
   }
 
   .bg-\[\#7F1D2E\] {
@@ -49251,6 +50350,10 @@ registerSW({ immediate: true });
 
   .bg-\[\#291E09\] {
     background-color: #291e09;
+  }
+
+  .bg-\[\#312E81\] {
+    background-color: #312e81;
   }
 
   .bg-\[\#451A03\] {
@@ -49355,6 +50458,10 @@ registerSW({ immediate: true });
 
   .bg-\[\#EE4D2D\] {
     background-color: #ee4d2d;
+  }
+
+  .bg-\[\#EEF2FF\] {
+    background-color: #eef2ff;
   }
 
   .bg-\[\#EF4444\] {
@@ -49692,6 +50799,10 @@ registerSW({ immediate: true });
     padding-top: calc(var(--spacing) * 11);
   }
 
+  .pt-28 {
+    padding-top: calc(var(--spacing) * 28);
+  }
+
   .pr-0 {
     padding-right: 0;
   }
@@ -49862,6 +50973,10 @@ registerSW({ immediate: true });
     font-size: 12.5px;
   }
 
+  .text-\[12px\] {
+    font-size: 12px;
+  }
+
   .text-\[13px\] {
     font-size: 13px;
   }
@@ -49884,6 +50999,16 @@ registerSW({ immediate: true });
 
   .text-\[clamp\(1\.05rem\,2\.8vw\,1\.45rem\)\] {
     font-size: clamp(1.05rem, 2.8vw, 1.45rem);
+  }
+
+  .leading-\[1\.12\] {
+    --tw-leading: 1.12;
+    line-height: 1.12;
+  }
+
+  .leading-\[1\.15\] {
+    --tw-leading: 1.15;
+    line-height: 1.15;
   }
 
   .leading-none {
@@ -49951,6 +51076,14 @@ registerSW({ immediate: true });
     letter-spacing: var(--tracking-wider);
   }
 
+  .\[overflow-wrap\:anywhere\] {
+    overflow-wrap: anywhere;
+  }
+
+  .break-words {
+    overflow-wrap: break-word;
+  }
+
   .whitespace-nowrap {
     white-space: nowrap;
   }
@@ -49977,6 +51110,10 @@ registerSW({ immediate: true });
 
   .text-\[\#4B5563\] {
     color: #4b5563;
+  }
+
+  .text-\[\#4F46E5\] {
+    color: #4f46e5;
   }
 
   .text-\[\#5A626A\] {
@@ -50037,6 +51174,10 @@ registerSW({ immediate: true });
 
   .text-\[\#94A3B8\] {
     color: #94a3b8;
+  }
+
+  .text-\[\#312E81\] {
+    color: #312e81;
   }
 
   .text-\[\#0369A1\] {
@@ -50125,6 +51266,10 @@ registerSW({ immediate: true });
 
   .text-\[\#D97706\] {
     color: #d97706;
+  }
+
+  .text-\[\#E0E7FF\] {
+    color: #e0e7ff;
   }
 
   .text-\[\#E0F2FE\] {
@@ -50389,6 +51534,10 @@ registerSW({ immediate: true });
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
+  .ring-\[\#4F46E5\] {
+    --tw-ring-color: #4f46e5;
+  }
+
   .ring-\[\#10B981\] {
     --tw-ring-color: #10b981;
   }
@@ -50399,6 +51548,10 @@ registerSW({ immediate: true });
 
   .ring-\[\#38BDF8\]\/30 {
     --tw-ring-color: oklab(75.3513% -.0842999 -.110505 / .3);
+  }
+
+  .ring-\[\#38BDF8\]\/65 {
+    --tw-ring-color: oklab(75.3513% -.0842999 -.110505 / .65);
   }
 
   .ring-\[\#0284C7\]\/35 {
@@ -50473,6 +51626,12 @@ registerSW({ immediate: true });
     transition-duration: var(--tw-duration, var(--default-transition-duration));
   }
 
+  .transition-opacity {
+    transition-property: opacity;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+
   .transition-transform {
     transition-property: transform, translate, scale, rotate;
     transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
@@ -50516,6 +51675,10 @@ registerSW({ immediate: true });
 
   .\[-ms-overflow-style\:none\] {
     -ms-overflow-style: none;
+  }
+
+  .\[-webkit-touch-callout\:none\] {
+    -webkit-touch-callout: none;
   }
 
   @media (hover: hover) {
@@ -50611,6 +51774,14 @@ registerSW({ immediate: true });
       background-color: #991b32;
     }
 
+    .hover\:bg-\[\#3730A3\]:hover {
+      background-color: #3730a3;
+    }
+
+    .hover\:bg-\[\#4338CA\]:hover {
+      background-color: #4338ca;
+    }
+
     .hover\:bg-\[\#25664A\]:hover {
       background-color: #25664a;
     }
@@ -50645,6 +51816,10 @@ registerSW({ immediate: true });
 
     .hover\:bg-\[\#DFDBD2\]:hover {
       background-color: #dfdbd2;
+    }
+
+    .hover\:bg-\[\#E0E7FF\]:hover {
+      background-color: #e0e7ff;
     }
 
     .hover\:bg-\[\#E2DFD7\]:hover {
@@ -50764,6 +51939,10 @@ registerSW({ immediate: true });
     scale: var(--tw-scale-x) var(--tw-scale-y);
   }
 
+  .active\:scale-\[0\.97\]:active {
+    scale: .97;
+  }
+
   .active\:scale-\[0\.98\]:active {
     scale: .98;
   }
@@ -50801,6 +51980,10 @@ registerSW({ immediate: true });
   }
 
   @media (min-width: 40rem) {
+    .sm\:top-13 {
+      top: calc(var(--spacing) * 13);
+    }
+
     .sm\:col-span-1 {
       grid-column: span 1 / span 1;
     }
@@ -50813,10 +51996,6 @@ registerSW({ immediate: true });
       margin-inline: calc(var(--spacing) * -6);
     }
 
-    .sm\:-mt-3 {
-      margin-top: calc(var(--spacing) * -3);
-    }
-
     .sm\:mb-5 {
       margin-bottom: calc(var(--spacing) * 5);
     }
@@ -50825,8 +52004,20 @@ registerSW({ immediate: true });
       margin-bottom: calc(var(--spacing) * 7);
     }
 
+    .sm\:mb-10 {
+      margin-bottom: calc(var(--spacing) * 10);
+    }
+
+    .sm\:block {
+      display: block;
+    }
+
     .sm\:inline-flex {
       display: inline-flex;
+    }
+
+    .sm\:h-3 {
+      height: calc(var(--spacing) * 3);
     }
 
     .sm\:h-3\.5 {
@@ -50837,12 +52028,12 @@ registerSW({ immediate: true });
       height: calc(var(--spacing) * 4);
     }
 
-    .sm\:h-8 {
-      height: calc(var(--spacing) * 8);
-    }
-
     .sm\:h-9 {
       height: calc(var(--spacing) * 9);
+    }
+
+    .sm\:h-11 {
+      height: calc(var(--spacing) * 11);
     }
 
     .sm\:h-32 {
@@ -50893,6 +52084,10 @@ registerSW({ immediate: true });
       min-height: 56px;
     }
 
+    .sm\:w-3 {
+      width: calc(var(--spacing) * 3);
+    }
+
     .sm\:w-3\.5 {
       width: calc(var(--spacing) * 3.5);
     }
@@ -50901,8 +52096,8 @@ registerSW({ immediate: true });
       width: calc(var(--spacing) * 4);
     }
 
-    .sm\:w-9 {
-      width: calc(var(--spacing) * 9);
+    .sm\:w-11 {
+      width: calc(var(--spacing) * 11);
     }
 
     .sm\:w-14 {
@@ -50921,12 +52116,8 @@ registerSW({ immediate: true });
       width: calc(var(--spacing) * 72);
     }
 
-    .sm\:min-w-\[280px\] {
-      min-width: 280px;
-    }
-
-    .sm\:flex-1 {
-      flex: 1;
+    .sm\:min-w-\[320px\] {
+      min-width: 320px;
     }
 
     .sm\:grid-cols-2 {
@@ -50945,12 +52136,20 @@ registerSW({ immediate: true });
       grid-template-columns: repeat(5, minmax(0, 1fr));
     }
 
-    .sm\:grid-cols-\[minmax\(200px\,1fr\)_36px_minmax\(200px\,1fr\)\] {
-      grid-template-columns: minmax(200px, 1fr) 36px minmax(200px, 1fr);
-    }
-
     .sm\:grid-cols-\[minmax\(200px\,1fr\)_38px_minmax\(200px\,1fr\)\] {
       grid-template-columns: minmax(200px, 1fr) 38px minmax(200px, 1fr);
+    }
+
+    .sm\:grid-cols-\[minmax\(200px\,1fr\)_42px_minmax\(200px\,1fr\)\] {
+      grid-template-columns: minmax(200px, 1fr) 42px minmax(200px, 1fr);
+    }
+
+    .sm\:grid-cols-\[minmax\(260px\,1fr\)_32px\] {
+      grid-template-columns: minmax(260px, 1fr) 32px;
+    }
+
+    .sm\:grid-cols-\[minmax\(260px\,1fr\)_34px\] {
+      grid-template-columns: minmax(260px, 1fr) 34px;
     }
 
     .sm\:flex-col {
@@ -51093,6 +52292,10 @@ registerSW({ immediate: true });
       padding-inline: calc(var(--spacing) * 3.5);
     }
 
+    .sm\:px-4 {
+      padding-inline: calc(var(--spacing) * 4);
+    }
+
     .sm\:px-6 {
       padding-inline: calc(var(--spacing) * 6);
     }
@@ -51105,6 +52308,14 @@ registerSW({ immediate: true });
       padding-block: calc(var(--spacing) * 2.5);
     }
 
+    .sm\:py-3 {
+      padding-block: calc(var(--spacing) * 3);
+    }
+
+    .sm\:py-3\.5 {
+      padding-block: calc(var(--spacing) * 3.5);
+    }
+
     .sm\:py-8 {
       padding-block: calc(var(--spacing) * 8);
     }
@@ -51113,20 +52324,12 @@ registerSW({ immediate: true });
       padding-top: calc(var(--spacing) * 2);
     }
 
-    .sm\:pt-2\.5 {
-      padding-top: calc(var(--spacing) * 2.5);
-    }
-
     .sm\:pt-3 {
       padding-top: calc(var(--spacing) * 3);
     }
 
-    .sm\:pt-6 {
-      padding-top: calc(var(--spacing) * 6);
-    }
-
-    .sm\:pb-2\.5 {
-      padding-bottom: calc(var(--spacing) * 2.5);
+    .sm\:pt-4 {
+      padding-top: calc(var(--spacing) * 4);
     }
 
     .sm\:pb-4 {
@@ -51179,6 +52382,14 @@ registerSW({ immediate: true });
 
     .sm\:text-\[11px\] {
       font-size: 11px;
+    }
+
+    .sm\:text-\[13\.5px\] {
+      font-size: 13.5px;
+    }
+
+    .sm\:text-\[28px\] {
+      font-size: 28px;
     }
 
     .sm\:text-\[30px\] {
